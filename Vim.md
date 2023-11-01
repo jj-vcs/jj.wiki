@@ -1,3 +1,5 @@
+# Using Vim as a diff tool
+
 `vimdiff` comes as a pre-configured merge tool for [`jj`](https://github.com/martinvonz/jj)
 and can be used with `jj resolve` out of the box. However, the default configuration for
 `vimdiff` as a diff editor (for `jj split`, etc.) is barely useable.
