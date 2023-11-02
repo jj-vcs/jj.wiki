@@ -11,7 +11,10 @@ Emacs modes like [`eglot`](https://github.com/joaotavora/eglot), the first-party
 
 `.jjconfig.toml`
 
-```
+```toml
 [merge-tools.ediff]
 program = 'sh'
-merge-args = ['-c', 'emacsclient -c --eval "(ediff-merge-files-with-ancestor \"$0\" \"$1\" \"$2\" nil \"$3\")"', '$left', '$right', '$base', '$output']
+merge-args = ['-c',
+  'emacsclient -c --eval "(ediff-merge-files-with-ancestor \"$0\" \"$1\" \"$2\" nil \"$3\")"',
+  '$left', '$right', '$base', '$output']
+```
