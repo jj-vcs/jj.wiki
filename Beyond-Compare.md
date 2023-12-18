@@ -26,8 +26,8 @@ On Windows, the configuration should be similar but use `/blah` instead of `-bla
 ```toml
 [merge-tools.bc]
 program = "bcomp"
-edit-args = ["$left", "$right", "/leftreadonly"]
-merge-args = ["$left", "$right", "$base", "$output", "/expandall", "/automerge", "/reviewconflicts"]
+edit-args = ["$left", "$right", "/leftreadonly", "/expandall"]
+merge-args = ["$left", "$right", "$base", "$output", "/automerge", "/reviewconflicts"]
 
 [merge-tools.bc-3]
 program = "bcomp"
