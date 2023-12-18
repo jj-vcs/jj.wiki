@@ -2,6 +2,8 @@
 
 They do have a generous free trial. It's "30 days", but this only counts the days you actively use the program.
 
+Beyond Compare can substitute for `meld` for [3-pane diff editing](https://martinvonz.github.io/jj/stable/config/#experimental-3-pane-diff-editing). This is helpful for recent MacOS versions, where `meld` does not currently work well.
+
 Here are some decent configs for Linux.
 
 ```toml
