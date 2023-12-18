@@ -1,6 +1,6 @@
 [Beyond Compare](https://www.scootersoftware.com/home) is neither free as in freedom nor free as in beer. Only the "Pro" edition seems usable for version control.
 
-They do have a generous free trial. It's "30 days", but this only counts the days you actively used the program.
+They do have a generous free trial. It's "30 days", but this only counts the days you actively use the program.
 
 Here are some decent configs for Linux.
 
