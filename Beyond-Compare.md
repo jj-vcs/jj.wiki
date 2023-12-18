@@ -9,14 +9,14 @@ Here are some decent configs for Linux.
 ```toml
 [merge-tools.bc] 
 program = "bcompare" # On MacOS, this should be "bcomp".
-edit-args = ["$left", "$right", "-ro1"]
+edit-args = ["$left", "$right", "-ro1", "-expandall"]
 merge-args = ["$left", "$right", "$base", "$output", "-automerge", "-reviewconflicts"]
 
 [merge-tools.bc-3]
 # Alternative config similar to `meld-3`. See
 # https://martinvonz.github.io/jj/stable/config/#experimental-3-pane-diff-editing
 program="bcompare"  # On MacOS, this should be "bcomp".
-edit-args = ["$left", "$right",  "-mergeoutput=$output", "-ro1", "-ro2"]
+edit-args = ["$left", "$right",  "-mergeoutput=$output", "-ro1", "-ro2", "-expandall"]
 # Optionally, can copy `merge-args` from the above example
 ```
 
