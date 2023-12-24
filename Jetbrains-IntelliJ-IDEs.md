@@ -12,6 +12,6 @@ edit-args = ["diff",  "$left", "$right"]
 merge-args = ["merge" , "$left", "$right", "$base", "$output"]
 ```
 
-The "program" field will likely need to be adjusted. See (command-line interface docs for IDEA)[https://www.jetbrains.com/help/idea/working-with-the-ide-features-from-command-line.html] for information. The other IntelliJ IDEs have similar instructions, only the name and the path to the binary change.
+The "program" field will likely need to be adjusted. See [command-line interface docs for IDEA](https://www.jetbrains.com/help/idea/working-with-the-ide-features-from-command-line.html) for information. The other IntelliJ IDEs have similar instructions, only the name and the path to the binary change.
 
 https://plugins.jetbrains.com/ has some nice plugins. For example, there is a plugin to compare images.
