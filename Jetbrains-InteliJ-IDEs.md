@@ -2,6 +2,8 @@
 
 This works for most of Jetbrains/InteliJ's IDEs, including IDEA (even the free community edition), PyCharm (even the free community edition), CLion. It might make sense to install one of the free IDEs just for the merge tool.
 
+### Linux
+
 Here is a snippet for your config, using IDEA as the example:
 
 ```toml
