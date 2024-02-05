@@ -1,3 +1,9 @@
+# Syntax highlighting while editing commit descriptions
+
+The [`vim-jjdescription` Vim plugin](https://github.com/avm99963/vim-jjdescription)
+provides highlighting of `.jjdescription` files that `jj` uses to edit commit messages.
+
+
 # Using Vim as a diff tool
 
 `vimdiff` comes as a pre-configured merge tool for [`jj`](https://github.com/martinvonz/jj)
