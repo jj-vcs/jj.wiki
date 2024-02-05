@@ -1,9 +1,3 @@
-# Syntax highlighting while editing commit descriptions
-
-The [`vim-jjdescription` Vim plugin](https://github.com/avm99963/vim-jjdescription)
-provides highlighting of `.jjdescription` files that `jj` uses to edit commit messages.
-
-
 # Using Vim as a diff tool
 
 `vimdiff` comes as a pre-configured merge tool for [`jj`](https://github.com/martinvonz/jj)
@@ -47,3 +41,10 @@ To more conveniently use Vim as a difftool for `jj`, try one of the following se
 - The UI if `DirDiff` is better if you have many files to compare, while the `vimtabdiff.py` is better for fewer files
 - vimtabdiff.py requires having Python installed, while DirDiff doesn't.
 - DirDiff requires installing a Vim plugin, while vimtabdiff.py doesn't.
+
+
+# Syntax highlighting for editing commit descriptions
+
+The [`vim-jjdescription` Vim plugin](https://github.com/avm99963/vim-jjdescription)
+provides highlighting of `.jjdescription` files that `jj` uses to edit commit messages.
+
