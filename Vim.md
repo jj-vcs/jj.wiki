@@ -49,4 +49,4 @@ The [`vim-jjdescription` Vim plugin](https://github.com/avm99963/vim-jjdescripti
 provides highlighting of `.jjdescription` files that `jj` uses to edit commit messages.
 
 # Telescope Pickers
-[`zschreur/jj_telescope`](https://github.com/zschreur/jj_telescope) is a neovim plugin to provide you with similar behavior to telescope's `builtin.git_files` function.
+[`zschreur/telescope-jj.nvim`](https://github.com/zschreur/telescope-jj.nvim) is a neovim plugin to provide you with similar behavior to telescope's `builtin.git_files` function.
