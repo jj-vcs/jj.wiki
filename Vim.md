@@ -48,5 +48,5 @@ To more conveniently use Vim as a difftool for `jj`, try one of the following se
 The [`vim-jjdescription` Vim plugin](https://github.com/avm99963/vim-jjdescription)
 provides highlighting of `.jjdescription` files that `jj` uses to edit commit messages.
 
-# Telescope Pickers
+# Telescope Extension
 [`zschreur/telescope-jj.nvim`](https://github.com/zschreur/telescope-jj.nvim) is a neovim plugin to provide you with similar behavior to telescope's `builtin.git_files` function.
