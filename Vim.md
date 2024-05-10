@@ -50,6 +50,15 @@ provides highlighting of `.jjdescription` files that `jj` uses to edit commit me
 
 # Neovim
 
+You can use [AstroCommunity](https://github.com/AstroNvim/astrocommunity) (even without using AstroNvim) to configure all these plugins at once. Import the [jj pack](https://github.com/AstroNvim/astrocommunity/tree/main/lua/astrocommunity/pack/jj) in your Lazy.nvim config:
+
+```lua
+{
+  "AstroNvim/astrocommunity",
+  { import = "astrocommunity.pack.jj" },
+}
+```
+
 ## Telescope Extension
 
 [`zschreur/telescope-jj.nvim`](https://github.com/zschreur/telescope-jj.nvim) is a Neovim plugin to provide you with similar behavior to Telescope's `builtin.git_files` and `builtin.git_status` functions, as well listing conflicts.
