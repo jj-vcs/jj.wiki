@@ -48,5 +48,12 @@ To more conveniently use Vim as a difftool for `jj`, try one of the following se
 The [`vim-jjdescription` Vim plugin](https://github.com/avm99963/vim-jjdescription)
 provides highlighting of `.jjdescription` files that `jj` uses to edit commit messages.
 
-# Telescope Extension
-[`zschreur/telescope-jj.nvim`](https://github.com/zschreur/telescope-jj.nvim) is a neovim plugin to provide you with similar behavior to telescope's `builtin.git_files` function.
+# Neovim
+
+## Telescope Extension
+
+[`zschreur/telescope-jj.nvim`](https://github.com/zschreur/telescope-jj.nvim) is a Neovim plugin to provide you with similar behavior to Telescope's `builtin.git_files` and `builtin.git_status` functions, as well listing conflicts.
+
+## Neo-tree Extension
+
+[`Cretezy/neo-tree-jj.nvim`](https://github.com/Cretezy/neo-tree-jj.nvim) is a Neovim plugin to provide you with similar behavior to Neo-tree's `git_status` source. It can add a tab to Neo-tree to display the current status of a jj repo.
