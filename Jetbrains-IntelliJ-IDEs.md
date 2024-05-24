@@ -2,13 +2,14 @@
 
 This works for most of Jetbrains/IntelliJ's IDEs, including IDEA (even the free community edition), PyCharm (even the free community edition), and CLion. It might make sense to install one of the free IDEs just for the merge tool.
 
-### Linux
-
 Here is a snippet for your config, using IDEA as the example:
 
 ```toml
 [merge-tools.idea]
-program = "idea.sh"  # Likely needs to be adjusted, see below
+# Likely needs to be adjusted, see below
+program = "idea.sh"                                                  # Linux
+program = "/Applications/IntelliJ IDEA CE.app/Contents/MacOS/idea"   # MacOS
+
 diff-args = ["diff",  "$left", "$right"]
 edit-args = ["diff",  "$left", "$right"]
 merge-args = ["merge" , "$left", "$right", "$base", "$output"]
