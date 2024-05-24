@@ -1,1 +1,1 @@
-https://github.com/noahmayr/vjj
+A `jj` TUI based on fzf: https://github.com/noahmayr/vjj
