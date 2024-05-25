@@ -41,3 +41,5 @@ jj -r@ -l1 --no-graph -T "" --stat | tail -n1 | sd "(\\d+) files? changed, (\\d+
 detect_folders = [".jj"]
 style = "blue"
 ```
+
+This is partially inspired by the [fish] prompt example.
