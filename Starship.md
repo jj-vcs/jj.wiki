@@ -41,4 +41,4 @@ jj log -r@ -l1 --no-graph -T "" --stat | tail -n1 | sd "(\d+) files? changed, (\
 '''
 ```
 
-This is partially inspired by the [Fish Shell] prompt example.
+This is partially inspired by the [Fish Shell](Fish Shell) prompt example.
