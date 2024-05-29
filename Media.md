@@ -6,6 +6,7 @@ This page contains links to external media resources about Jujutsu.
 
 ## Articles
 
+- **May 2024**: [Jujutsu Strategies](https://reasonablypolymorphic.com/blog/jj-strategy/index.html) by Sandy Maguire
 - **Apr 2024**: [A Better Merge Workflow with Jujutsu](https://ofcr.se/jujutsu-merge-workflow) by Benjamin Tan
 - **Feb 2024**: [jj init](https://v5.chriskrycho.com/essays/jj-init/) by Chris Krycho
 - **Jan 2024**: [Jujutsu: a new, Git-compatible version control system](https://lwn.net/Articles/958468/) by Daroc Alden
