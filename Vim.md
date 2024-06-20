@@ -95,3 +95,7 @@ You can use [AstroCommunity](https://github.com/AstroNvim/astrocommunity) (even 
   { import = "astrocommunity.pack.jj" },
 }
 ```
+
+## Conflict resolution merge tool
+
+The [`jj-diffconflicts` plugin](https://github.com/rafikdraoui/jj-diffconflicts) provides an interface to resolve merge conflicts. It can be configured to be invoked through `jj resolve`.
