@@ -1,0 +1,2 @@
+- https://github.com/gulbanana/gg — GUI made with Tauri
+- https://github.com/Cretezy/lazyjj — TUI made with Ratatui
