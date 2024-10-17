@@ -14,5 +14,6 @@ This page contains links to external media resources about Jujutsu.
 
 ## Videos
 
+- **Sep 2024**:  Jujutsu - A Git-compatible VCS by Martin von Zweigbergk ([talk at GitMerge 2024](https://www.youtube.com/watch?v=LV0JzI8IcCY))
 - **Mar 2024**: jj init by Chris Krycho ([video series](https://www.youtube.com/playlist?list=PLelyiwKWHHAq01Pvmpf6x7J0y-yQpmtxp))
 - **Sep 2022**: Jujutsu: A Git-Compatible VCS by Martin von Zweigbergk (talk at Git Merge 2022: [video recording](https://www.youtube.com/watch?v=bx_LGilOuE4), [slides](https://docs.google.com/presentation/d/1F8j9_UOOSGUN9MvHxPZX_L4bQ9NMcYOp1isn17kTC_M/view))
