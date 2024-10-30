@@ -13,8 +13,12 @@ not wait for FileMerge to exit. With this config, you have to fully quit the Fil
 [merge-tools.filemerge]
 # Note: You have to fully exit FileMerge for `jj` to move on.
 program = "open"
-edit-args = ["-a", "FileMerge", "-n", "-W", "--args", "-left", "$left", "-right", "$right", "-merge", "$output"]
-merge-args = ["-a", "FileMerge", "-n", "-W", "--args", "-left", "$left", "-right", "$right", "-ancestor", "$base", "-merge", "$output",]
+edit-args = ["-a", "FileMerge", "-n", "-W", "--args",
+             "-left", "$left", "-right", "$right",
+             "-merge", "$output"]
+merge-args = ["-a", "FileMerge", "-n", "-W", "--args",
+              "-left", "$left", "-right", "$right",
+              "-ancestor", "$base", "-merge", "$output",]
 ```
 
 ![image](https://github.com/user-attachments/assets/3d458df7-6c3e-4e9c-bc85-f4db9aec40fe)
