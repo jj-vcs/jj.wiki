@@ -1,0 +1,12 @@
+TODO: De-duplicate this information, I think it's also mentioned in the docs somewhere.
+
+## GUI
+
+- https://github.com/gulbanana/gg — GUI made with Tauri
+- www.visualjj.com - Visual Studio Code plugin/GUI, proprietary, currently in beta
+
+## TUI
+
+- https://github.com/Cretezy/lazyjj — TUI made with Ratatui
+- https://github.com/faldor20/jj_tui - TUI made with OCaml
+- https://github.com/tim-janik/tools/tree/master/jj-fzf - FZF interface
