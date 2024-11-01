@@ -1,4 +1,4 @@
-TODO: De-duplicate this information, I think it's also mentioned in the docs somewhere.
+TODO: De-duplicate this information, I think it's also mentioned in the docs somewhere. This page could become a link to elsewhere.
 
 ## GUI
 
