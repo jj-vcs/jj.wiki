@@ -1,0 +1,1 @@
+Moved to https://github.com/martinvonz/jj/wiki/GUI-and-TUI
