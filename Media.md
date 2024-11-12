@@ -9,6 +9,7 @@ This page contains links to external media resources about Jujutsu.
 
 - **Nov 2024**: [Jujutsu: A Haven for Mercurial Users at Mozilla](https://ahal.ca/blog/2024/jujutsu-mercurial-haven/) by Andrew Halberstadt
 - **Nov 2024**: [Git and jujutsu: in miniature](https://lottia.net/notes/0013-git-jujutsu-miniature.html) by Charlotte
+- **Nov 2024**: [JJ-FZF - a TUI for Jujutsu](https://testbit.eu/2024/jj-fzf-tui-jujutsu) and JJ experience by Tim Janik
 - **Jun 2024**: [Basic JJ workflows](https://blog.chay.dev/basic-jj-workflows/) by Chay
 - **May 2024**: [Jujutsu Strategies](https://reasonablypolymorphic.com/blog/jj-strategy/index.html) by Sandy Maguire
 - **Apr 2024**: [A Better Merge Workflow with Jujutsu](https://ofcr.se/jujutsu-merge-workflow) by Benjamin Tan
