@@ -6,6 +6,7 @@ This page contains links to external media resources about Jujutsu.
 
 ## Articles
 
+- **Nov 2024**: [Git and jujutsu: in miniature](https://lottia.net/notes/0013-git-jujutsu-miniature.html) by Charlotte
 - **June 2024**: [Basic JJ workflows](https://blog.chay.dev/basic-jj-workflows/) by Chay
 - **May 2024**: [Jujutsu Strategies](https://reasonablypolymorphic.com/blog/jj-strategy/index.html) by Sandy Maguire
 - **Apr 2024**: [A Better Merge Workflow with Jujutsu](https://ofcr.se/jujutsu-merge-workflow) by Benjamin Tan
