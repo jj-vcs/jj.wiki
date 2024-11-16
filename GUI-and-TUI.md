@@ -9,4 +9,4 @@ TODO: De-duplicate this information, I think it's also mentioned in the docs som
 
 - https://github.com/Cretezy/lazyjj — TUI made with Ratatui
 - https://github.com/faldor20/jj_tui - TUI made with OCaml
-- https://github.com/tim-janik/tools/tree/master/jj-fzf - [`fzf`](https://github.com/junegunn/fzf)-based interface
+- https://github.com/tim-janik/jj-fzf - An [`fzf`](https://github.com/junegunn/fzf)-based interface
