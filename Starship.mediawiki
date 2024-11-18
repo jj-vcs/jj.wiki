@@ -1,7 +1,7 @@
 https://starship.rs/ is a cross-shell prompt.
 
 For some info about the jj change you are currently at you can use:
-```
+```toml
 [custom.jj]
 command = '''
 jj log -r@ -n1 --ignore-working-copy --no-graph --color always  -T '
