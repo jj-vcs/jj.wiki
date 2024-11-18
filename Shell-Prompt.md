@@ -1,5 +1,8 @@
 # Adding jj information to the shell prompt
 
+> [!TIP]
+> [[Fish shell]] users or [[Starship]] prompt users should review those pages instead as they have more specific advice.
+
 Some users like to have information about the current repository status printed out with every shell prompt.
 The following is example code that defines a shell function to check for the presence of a jj or Git repository,
 prints useful information about the repository, and adds the function to the PS1 prompt in bash or zsh.
