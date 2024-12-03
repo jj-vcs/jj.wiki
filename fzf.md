@@ -10,7 +10,7 @@ _Having trouble remembering useful revsets?_
 
 > Note: Once `jj util exec` is released this can be powered by `jj` directly via an alias like `jj rlog`
 
-![](https://gist.github.com/user-attachments/assets/916e35d1-a7fd-4ae3-9411-0dbffd8e35b3)
+<img width="2512" alt="Screenshot 2024-12-03 at 11 51 56 AM" src="https://github.com/user-attachments/assets/6c8b2a2b-54c9-48c8-b47a-0243f7d31623">
 
 ## VJJ
 
