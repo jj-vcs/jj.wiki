@@ -2,7 +2,7 @@
 
 ## Using `mergiraf merge`
 
-The currently released version of Mergiraf (0.3.1) doesn't support a `-o`/`--output` flag, so you will need a pre-release version of Mergiraf to use this option. To use this option, add the following snippet to your `jj` configuration:
+The currently-released version of Mergiraf as of 2024-12-03 (version 0.3.1) doesn't support a `-o`/`--output` flag, so you will need a pre-release version of Mergiraf to use this option. To use this option, add the following snippet to your `jj` configuration:
 
 ```toml
 [merge-tools.mergiraf]
