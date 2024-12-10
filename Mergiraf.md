@@ -5,7 +5,9 @@ To configure Mergiraf as a merge tool for `jj resolve`, add the following snippe
 ```toml
 [merge-tools.mergiraf]
 program = "mergiraf"
-merge-args = ["merge", "$base", "$left", "$right", "-o", "$output"]
+merge-args = ["merge", "$base", "$left", "$right", "-o", "$output", "--fast"]
 merge-conflict-exit-codes = [1]
 conflict-marker-style = "git"
 ```
+
+Currently, the `--fast` flag often gives the best results, because the structural merge algorithm doesn't always maintain comments and spacing in the result of the file (even parts without conflicts). It may also be possible to use `mergiraf solve` instead of `mergiraf merge`.
