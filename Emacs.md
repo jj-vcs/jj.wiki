@@ -8,6 +8,8 @@ Emacs modes like [`eglot`](https://github.com/joaotavora/eglot), the first-party
   (add-to-list 'project-vc-extra-root-markers ".jj"))
 ```
 
+[Projectile](https://github.com/bbatsov/projectile/), an alternative package for project management, has built-in recognition of `.jj` as being workspace roots already.
+
 ## `ediff` as a merge tool
 
 `.jjconfig.toml`
@@ -19,3 +21,7 @@ merge-args = ['-c',
   'emacsclient -c --eval "(ediff-merge-files-with-ancestor \"$0\" \"$1\" \"$2\" nil \"$3\")"',
   '$left', '$right', '$base', '$output']
 ```
+
+## `jujusushi`
+
+[jujutsushi - A emacs interface to jujutsu](https://git.sr.ht/~puercopop/jujutsushi) is an Emacs package for working with `jj` from within Emacs.
