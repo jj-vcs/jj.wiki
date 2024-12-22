@@ -25,3 +25,7 @@ merge-args = ['-c',
 ## `jujutsushi`
 
 [jujutsushi - A emacs interface to jujutsu](https://git.sr.ht/~puercopop/jujutsushi) is an Emacs package for working with `jj` from within Emacs.
+
+## `jujutsu.el`
+
+[jujutsu.el: An Emacs interface for jujutsu, inspired by magit and humbly not attempting to match it in scope.](https://github.com/bennyandresen/jujutsu.el)
