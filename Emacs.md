@@ -29,3 +29,7 @@ merge-args = ['-c',
 ## `jujutsu.el`
 
 [jujutsu.el: An Emacs interface for jujutsu, inspired by magit and humbly not attempting to match it in scope.](https://github.com/bennyandresen/jujutsu.el)
+
+## `vc-jj.el`
+
+A work-in-progress [jj backend](https://codeberg.org/vifon/vc-jj.el) for the built-in `vc` version control of Emacs.
