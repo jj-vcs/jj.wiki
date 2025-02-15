@@ -33,3 +33,9 @@ merge-args = ['-c',
 ## `vc-jj.el`
 
 A work-in-progress [jj backend](https://codeberg.org/vifon/vc-jj.el) for the built-in `vc` version control of Emacs.
+
+## `jj-fzf` Integration
+
+The [jj-fzf](https://github.com/tim-janik/jj-fzf) TUI can be integrated into Emacs in terminal mode, to seamlessly carry out commit operations during Emacs use: 
+[Integrating jj-fzf into Emacs](https://testbit.eu/2025/jj-fzf-in-emacs).
+The blog article also covers an `after-save-hook` hook to keep the `jj operation log` updated with new snapshots once Emacs buffers are saved.
