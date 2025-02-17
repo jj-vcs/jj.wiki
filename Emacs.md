@@ -32,7 +32,7 @@ merge-args = ['-c',
 
 ## `vc-jj.el`
 
-A work-in-progress [jj backend](https://codeberg.org/vifon/vc-jj.el) for the built-in `vc` version control of Emacs.
+A work-in-progress [jj backend](https://codeberg.org/emacs-jj-vc/vc-jj.el) for the built-in `vc` version control of Emacs.
 
 ## `jj-fzf` Integration
 
