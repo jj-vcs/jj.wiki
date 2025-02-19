@@ -39,10 +39,11 @@ jj log -r@ -n1 --no-graph -T "" --stat | tail -n1 | sd "(\d+) files? changed, (\
 '''
 ```
 
-This is partially inspired by the [[Fish Shell|Fish Shell]] prompt example.
+This is partially inspired by the [[Fish Shell|Fish Shell]] prompt example. This is a quick solution, feel free to improve on it and share your improvements.
 
-This is a quick solution, feel free to improve on it and share your improvements.
+Example screenshot:
 
+<img width="612" alt="image" src="https://github.com/user-attachments/assets/b12e8076-4745-4fe4-a860-65b9ddbc48b9" />
 
 ---
 
@@ -99,3 +100,7 @@ when = true
 command = "jj root >/dev/null 2>&1 || starship module git_branch"
 description = "Only show git_branch if we're not in a jj repo"
 ```
+
+Example screenshot:
+
+<img width="709" alt="image" src="https://github.com/user-attachments/assets/2b8c84f8-c0f8-4871-bd48-eda8df65ea88" />
