@@ -1,3 +1,5 @@
+## Configuring Starship to call jj
+
 https://starship.rs/ is a cross-shell prompt.
 
 For some info about the jj change you are currently at you can use:
@@ -104,3 +106,33 @@ description = "Only show git_branch if we're not in a jj repo"
 Example screenshot:
 
 <img width="709" alt="image" src="https://github.com/user-attachments/assets/2b8c84f8-c0f8-4871-bd48-eda8df65ea88" />
+
+## Using starship-jj in Starship
+
+starship-jj uses the jj-cli crate to have better performance than having multiple jj invocations in your starship.toml
+
+https://gitlab.com/Lanastara/starship-jj
+
+install via 
+```bash
+  cargo install starship-jj --locked
+```
+
+and add it to your starship.toml
+
+```toml
+format="""
+...
+${custom.jj}\
+...
+"""
+
+#...
+
+[custom.jj]
+command='''starship-jj --ignore-working-copy starship prompt'''
+format = "[$symbol](blue bold) $output "
+symbol = "󱗆 "
+when = "jj root --ignore-working-copy"
+```
+
