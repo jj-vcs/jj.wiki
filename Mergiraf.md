@@ -1,6 +1,6 @@
 [Mergiraf](https://codeberg.org/mergiraf/mergiraf) is a "syntax-aware git merge driver for a growing collection of programming languages and file formats".
 
-To configure Mergiraf as a merge tool for `jj resolve`, add the following snippet to your `jj` configuration:
+Since `jj` 0.27.0, you can use `jj resolve --tool mergiraf` without any additional configuration required. For reference, here is the default configuration:
 
 ```toml
 [merge-tools.mergiraf]
