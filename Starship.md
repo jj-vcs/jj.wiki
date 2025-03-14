@@ -41,6 +41,9 @@ jj log -r@ -n1 --no-graph -T "" --stat | tail -n1 | sd "(\d+) files? changed, (\
 '''
 ```
 
+> [!TIP]
+> You can add the `--ignore-working-copy` flag to the `jj root` call, which tells `jj` not to update its snapshot of the working copy, to improve performance of the `when` check.
+
 This is partially inspired by the [[Fish Shell|Fish Shell]] prompt example. This is a quick solution, feel free to improve on it and share your improvements.
 
 Example screenshot:
