@@ -52,19 +52,18 @@ Example screenshot:
 
 ---
 
-Here's an alternate configuration. Importantly, by setting `when` to true and combining `jj root && jj log ...` directly into `command`, we can move from two (very expensive!) shell invocations down to one.
+Here's an alternate configuration. Importantly, by using `detect_folders` and removing the `when=true` we can remove a (very expensive!) shell invocation and only show the status on actual jj repositories.
 
 ```toml
 # custom module for jj status
 [custom.jj]
 ignore_timeout = true
-description = "current jj status"
-symbol = ""
-when = true
+description = "The current jj status"
+detect_folders = [".jj"]
+symbol = "🥋 "
 command = '''
-jj root > /dev/null && jj log --revisions @ --no-graph --ignore-working-copy --color always --limit 1 --template '
+jj log --revisions @ --no-graph --ignore-working-copy --color always --limit 1 --template '
   separate(" ",
-    "🥋",
     change_id.shortest(4),
     bookmarks,
     "|",
@@ -86,7 +85,7 @@ jj root > /dev/null && jj log --revisions @ --no-graph --ignore-working-copy --c
 '
 '''
 
-# disable git modules
+# optionally disable git modules
 [git_state]
 disabled = true
 
