@@ -113,7 +113,7 @@ Example screenshot:
 
 starship-jj uses the jj-cli crate to have better performance than having multiple jj invocations in your starship.toml
 
-https://gitlab.com/Lanastara/starship-jj
+https://gitlab.com/lanastara_foss/starship-jj
 
 install via 
 ```bash
