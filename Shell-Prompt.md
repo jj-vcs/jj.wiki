@@ -2,6 +2,8 @@
 
 > [!TIP]
 > [[Fish shell]] users or [[Starship]] prompt users should review those pages instead as they have more specific advice. Note that [Starship](https://starship.rs/) is a tool that supports multiple shell engines, including Bash and ZSH.
+>
+> ZSH users can also use [rkh/zsh-jj](https://github.com/rkh/zsh-jj) for `vcs_info` integration.
 
 Some users like to have information about the current repository status printed out with every shell prompt.
 The following is example code that defines a shell function to check for the presence of a jj or Git repository,
