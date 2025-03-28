@@ -1,8 +1,4 @@
-Sometimes you might have to collaborate with people still convinced that sharing
-a folder in a cloud storage and changing the name of the files once in a while
-is a perfectly acceptable CVS, except that they have no idea of what CVS means. 
-(This happens more often than you think in certain academic circles.)
-
+Sometimes you might have to collaborate with people that prefer using a cloud storage service rather than a CVS.
 Here is a clobbered up script to ease the pain of dealing with such situations.
 It uses `rclone` and `execline` but the latter could be replaced with any other
 scripting language. The example is for Dropbox but the same principle can be
