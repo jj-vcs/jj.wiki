@@ -26,7 +26,7 @@ To more conveniently use Vim as a difftool for `jj`, try one of the following se
  
 3. Make that script executable: `chmod +x vimdirdiff`.
 4. In your `.jjconfig.toml`, set `ui.diff-editor="vimdirdiff"`. 
-5. (Optional) You can optionally also create a similar `gvimdirdiff` script.
+5. (Optional) You can also create a similar `gvimdirdiff` script.
   The last line would need to be replaced with:
 
   ```bash
