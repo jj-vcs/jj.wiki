@@ -20,12 +20,19 @@ To more conveniently use Vim as a difftool for `jj`, try one of the following se
   # Shell-escape each path:
   DIR1=$(printf '%q' "$1"); shift
   DIR2=$(printf '%q' "$1"); shift
-  # The colorscheme is only important on Vim versions older than 9.0
-  vim "$@" -c "colorscheme murphy | DirDiff $DIR1 $DIR2"
+  # Setting the colorscheme is optional
+  vim "$@" -c "colorscheme murphy" -c "DirDiff $DIR1 $DIR2"
   ```
  
 3. Make that script executable: `chmod +x vimdirdiff`.
 4. In your `.jjconfig.toml`, set `ui.diff-editor="vimdirdiff"`. 
+5. (Optional) You can optionally also create a similar `gvimdirdiff` script.
+  The last line would need to be replaced with:
+
+  ```bash
+  gvim --nofork "$@" -c "colorscheme murphy" -c "DirDiff $DIR1 $DIR2"
+  ```
+
 
 
 ## `vimtabdiff.py` script
