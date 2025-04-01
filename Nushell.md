@@ -28,6 +28,6 @@ def jj-nu-log [
 
 Example of use:
 
-```
-$ jj-nu-log -r something change_id description "author.email()" "author.timestamp()" | update author_timestamp {into datetime}
+```nushell
+jj-nu-log -r something change_id description "author.email()" "author.timestamp()" | update author_timestamp {into datetime}
 ```
