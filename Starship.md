@@ -8,23 +8,9 @@ For some info about the jj change you are currently at you can use:
 command = '''
 jj log -r@ -n1 --ignore-working-copy --no-graph --color always  -T '
   separate(" ",
-    bookmarks.map(|x| if(
-        x.name().substr(0, 10).starts_with(x.name()),
-        x.name().substr(0, 10),
-        x.name().substr(0, 9) ++ "…")
-      ).join(" "),
-    tags.map(|x| if(
-        x.name().substr(0, 10).starts_with(x.name()),
-        x.name().substr(0, 10),
-        x.name().substr(0, 9) ++ "…")
-      ).join(" "),
-    surround("\"","\"",
-      if(
-         description.first_line().substr(0, 24).starts_with(description.first_line()),
-         description.first_line().substr(0, 24),
-         description.first_line().substr(0, 23) ++ "…"
-      )
-    ),
+    bookmarks.map(|x| truncate_end(10, x.name(), "…")).join(" "),
+    tags.map(|x| truncate_end(10, x.name(), "…")).join(" "),
+    surround("\"", "\"", truncate_end(24, description.first_line(), "…")),
     if(conflict, "conflict"),
     if(divergent, "divergent"),
     if(hidden, "hidden"),
@@ -74,12 +60,9 @@ jj log --revisions @ --no-graph --ignore-working-copy --color always --limit 1 -
       if(immutable, "🔒"),
     ),
     raw_escape_sequence("\x1b[1;32m") ++ if(empty, "(empty)"),
-    raw_escape_sequence("\x1b[1;32m") ++ if(description.first_line().len() == 0,
+    raw_escape_sequence("\x1b[1;32m") ++ coalesce(
+      truncate_end(29, description.first_line(), "…"),
       "(no description set)",
-      if(description.first_line().substr(0, 29) == description.first_line(),
-        description.first_line(),
-        description.first_line().substr(0, 29) ++ "…",
-      )
     ) ++ raw_escape_sequence("\x1b[0m"),
   )
 '
