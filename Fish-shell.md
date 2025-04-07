@@ -5,6 +5,8 @@ For setting up completions, see <https://jj-vcs.github.io/jj/latest/install-and-
 
 ## Prompt
 
+**Update:** Since fish 4.0, a basic jj prompt is shipped with fish out of the box: https://github.com/fish-shell/fish-shell/blob/master/share/functions/fish_jj_prompt.fish. You may still be interested in replacing the default `fish_jj_prompt` function with something more elaborate.
+
 There are multiple prompts that people have written for fish, each with their own benefits. They slot into the existing `fish_vcs_prompt` function right before `fish_git_prompt`, so that colocated jj repositories will print the jj prompt.
 
 Community members have written some example prompts:
