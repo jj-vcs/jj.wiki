@@ -19,6 +19,9 @@ Community members have written some example prompts:
 - strega-nil has written a prompt which will print significantly less information, good for those who prefer smaller prompts:
   + example: `(sl|main)`
   + <https://github.com/strega-nil/dotfiles/blob/02582a890981040da09d89edc1b4f85cd4fa03df/fish/functions/fish_jj_prompt.fish>
+- cole-h has written a prompt that includes the operation ID at the time the prompt was rendered:
+  + example: `(37a2601e41dc (empty))`
+  + <https://gist.github.com/cole-h/8257cce65264c49669c47d6f63286821>
 
 You can change fish functions with the `funced` command, which will bring up the current source of that function in your configured editor. First, you should add the `fish_jj_prompt` function:
 
