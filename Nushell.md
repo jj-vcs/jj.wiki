@@ -2,7 +2,8 @@
 
 `jj pr` can be used to sync changes with GitHub.
 This script uses [`gh` CLI](https://cli.github.com/) under the hood.
-Unlike `gh`, `jj pr`'s subcommands take revsets with `-r`.
+Unlike `gh`, `jj pr`'s subcommands take revsets with `-c`.
+For example `jj pr create -c @-`.
 
 https://github.com/eopb/jj-gh-pr.nu
 
