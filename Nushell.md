@@ -1,3 +1,36 @@
+## Creating and syncing GitHub PRs using changes and their descriptions
+
+`jj pr` can be used to sync changes with GitHub.
+This script uses [`gh` CLI](https://cli.github.com/) under the hood.
+Unlike `gh`, `jj pr`'s subcommands take revsets with `-r`.
+
+https://github.com/eopb/jj-gh-pr.nu
+
+```
+> jj pr --help
+Nushell command for opening Jujutsu PRs with GitHub
+
+Usage:
+  > jj pr
+
+Subcommands:
+  jj pr create (custom) - Create a PR for the current revision
+  jj pr merge (custom) - Merge an open PR
+  jj pr update base (custom) - Update a PRs base
+  jj pr update desc (custom) - Update a PR description with revision details
+  jj pr view (custom) - View details for a PR
+
+Flags:
+  -h, --help: Display the help message for this command
+
+Input/output types:
+  ╭───┬───────┬────────╮
+  │ # │ input │ output │
+  ├───┼───────┼────────┤
+  │ 0 │ any   │ any    │
+  ╰───┴───────┴────────╯
+```
+
 ## Gathering the output of jj log as a nushell table
 
 ```nushell
