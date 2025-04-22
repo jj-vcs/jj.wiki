@@ -30,9 +30,9 @@ merge-args = ['-c',
 
 [jujutsu.el: An Emacs interface for jujutsu, inspired by magit and humbly not attempting to match it in scope.](https://github.com/bennyandresen/jujutsu.el)
 
-## `vc-jj.el`
+## `vc-jj`
 
-A work-in-progress [jj backend](https://codeberg.org/emacs-jj-vc/vc-jj.el) for the built-in `vc` version control of Emacs.
+A [jj backend](https://codeberg.org/emacs-jj-vc/vc-jj.el) for the built-in `vc` version control of Emacs.  It can be installed from GNU Elpa: https://elpa.gnu.org/packages/vc-jj.html
 
 ## `jj-fzf` Integration
 
