@@ -67,3 +67,5 @@ Example of use:
 ```nushell
 jj-nu-log -r something change_id description "author.email()" "author.timestamp()" | update author_timestamp {into datetime}
 ```
+
+See [nujj](https://github.com/YPares/nujj) for a nushell module which exposes several nushell/jj utilities, including this.
