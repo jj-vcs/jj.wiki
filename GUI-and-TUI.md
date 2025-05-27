@@ -1,4 +1,4 @@
-TODO: De-duplicate this information with the Jujutsu docs page [Community-built tools around Jujutsu](https://jj-vcs.github.io/jj/latest/community_tools/). This page could become a link to those docs.
+TODO: De-duplicate this information with the Jujutsu docs page [Community-built tools around Jujutsu](https://jj-vcs.github.io/jj/latest/community_tools/). This page could become a link to those docs, or, if some information should only be in this wiki, those docs should give a clearer explanation of which information.
 
 ## GUI
 
