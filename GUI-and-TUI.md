@@ -3,12 +3,12 @@ TODO: De-duplicate this information with the Jujutsu docs page [Community-built 
 ## GUI
 
 - https://github.com/gulbanana/gg — GUI made with Tauri
-- www.visualjj.com - Visual Studio Code plugin/GUI, proprietary
+- www.visualjj.com — Visual Studio Code plugin/GUI, proprietary
 - https://github.com/keanemind/jjk — Jujutsu (jj) VCS support for VS Code, MIT license
 
 ## TUI
 
-- https://github.com/idursun/jjui - TUI made with Go. Well maintained.
+- https://github.com/idursun/jjui — TUI made with Go. Well maintained.
 - https://github.com/Cretezy/lazyjj — TUI made with Ratatui
-- https://github.com/faldor20/jj_tui - TUI made with OCaml
-- https://github.com/tim-janik/jj-fzf - An [`fzf`](https://github.com/junegunn/fzf)-based interface
+- https://github.com/faldor20/jj_tui — TUI made with OCaml
+- https://github.com/tim-janik/jj-fzf — An [`fzf`](https://github.com/junegunn/fzf)-based interface
