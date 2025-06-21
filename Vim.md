@@ -81,6 +81,39 @@ This pairs well with [`vim-jjdescription` Vim plugin](https://github.com/avm9996
 ui.editor = ["nvim", "--cmd", "let g:flatten_wait=1"]
 ```
 
+## Using Neovim as a diff editor (with existing git tooling)
+The following merge-tool setup can be using to create a temporary parent and current git commit before invoking neovim, allowing you to use existing tooling like [`sindrets/diffviewiew.nvim`](https://github.com/sindrets/diffview.nvim), [`NeogitOrg/neogit`](https://github.com/NeogitOrg/neogit), or [`tpope/vim-fugitive`](https://github.com/tpope/vim-fugitive) to edit and stage hunks during `jj split -i`, `jj diffedit`, etc.
+
+<details>
+  <summary>config.toml:</summary>
+
+```toml
+[merge-tools.neovim]
+program = "sh"
+edit-args = [
+  "-c",
+  """
+    set -eu
+    rm -f "$right/JJ-INSTRUCTIONS"
+    git -C "$left" init -q
+    git -C "$left" add -A
+    git -C "$left" commit -q -m baseline --allow-empty # create parent commit
+    mv "$left/.git" "$right"
+    git -C "$right" add --intent-to-add -A # create current working copy
+    (cd "$right"; nvim)
+    git -C "$right" diff-index --quiet --cached HEAD && { echo "No changes done, aborting split."; exit 1; }
+    git -C "$right" commit -q -m split # create commit on top of parent including changes
+    git -C "$right" restore . # undo changes in modified files
+    git -C "$right" reset .   # undo --intent-to-add
+    git -C "$right" clean -q -df # remove untracked files
+  """
+]
+```
+
+</details>
+
+To use, run i.e. `jj split -i --tool neovim`, stage changes how you normally would in git, then quit neovim.
+
 
 ## Telescope Extension
 
