@@ -6,7 +6,7 @@ For some info about the jj change you are currently at you can use:
 ```toml
 [custom.jj]
 command = '''
-jj log -r@ -n1 --ignore-working-copy --no-graph --color always  -T '
+jj log --revisions @ --limit 1 --ignore-working-copy --no-graph --color always  --template '
   separate(" ",
     bookmarks.map(|x| truncate_end(10, x.name(), "…")).join(" "),
     tags.map(|x| truncate_end(10, x.name(), "…")).join(" "),
