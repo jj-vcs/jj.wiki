@@ -115,9 +115,11 @@ ${custom.jj}\
 #...
 
 [custom.jj]
-command='''starship-jj --ignore-working-copy starship prompt'''
-format = "[$symbol](blue bold) $output "
-symbol = "󱗆 "
-when = "jj root --ignore-working-copy"
+command = "prompt"
+format = "$output"
+ignore_timeout = true
+shell = ["starship-jj", "--ignore-working-copy", "starship"]
+use_stdin = false
+when = true
 ```
 
