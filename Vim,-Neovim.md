@@ -114,20 +114,24 @@ edit-args = [
 
 To use, run i.e. `jj split -i --tool neovim`, stage changes how you normally would in git, then quit neovim.
 
+## Plugins supporting jj
 
-## Telescope Extension
+* [`jj-diffconflicts`](https://github.com/rafikdraoui/jj-diffconflicts) provides an interface to resolve merge conflicts. It can be configured to be invoked through `jj resolve`.
 
-[`zschreur/telescope-jj.nvim`](https://github.com/zschreur/telescope-jj.nvim) is a Neovim plugin to provide you with similar behavior to Telescope's `builtin.git_files` and `builtin.git_status` functions, as well listing conflicts.
+* [`vcsigns.nvim`](https://github.com/algmyr/vcsigns.nvim) adds gutter signs and hunk operations for various version control systems, including dedicated support for jj.
 
+* [`vcmarkers.nvim`](https://github.com/algmyr/vcmarkers.nvim) adds highlighting and operation for various conflict marker styles, but with specialized support for jj's conflict markers (e.g. cycling which side is shown as a snapshot).
 
-## Neo-tree Extension
+### Extensions
 
-[`Cretezy/neo-tree-jj.nvim`](https://github.com/Cretezy/neo-tree-jj.nvim) is a Neovim plugin to provide you with similar behavior to Neo-tree's `git_status` source. It can add a tab to Neo-tree to display the current status of a jj repo.
+* [`zschreur/telescope-jj.nvim`](https://github.com/zschreur/telescope-jj.nvim) is a Neovim plugin to provide you with similar behavior to Telescope's `builtin.git_files` and `builtin.git_status` functions, as well listing conflicts.
+
+* [`Cretezy/neo-tree-jj.nvim`](https://github.com/Cretezy/neo-tree-jj.nvim) is a Neovim plugin to provide you with similar behavior to Neo-tree's `git_status` source. It can add a tab to Neo-tree to display the current status of a jj repo.
 
 
 ## AstroNvim/AstroCommunity
 
-You can use [AstroCommunity](https://github.com/AstroNvim/astrocommunity) (even without using AstroNvim) to configure all these plugins at once. Import the [jj pack](https://github.com/AstroNvim/astrocommunity/tree/main/lua/astrocommunity/pack/jj) in your Lazy.nvim config:
+You can use [AstroCommunity](https://github.com/AstroNvim/astrocommunity) (even without using AstroNvim) to configure several of these plugins at once. Import the [jj pack](https://github.com/AstroNvim/astrocommunity/tree/main/lua/astrocommunity/pack/jj) in your Lazy.nvim config:
 
 ```lua
 {
@@ -135,7 +139,3 @@ You can use [AstroCommunity](https://github.com/AstroNvim/astrocommunity) (even 
   { import = "astrocommunity.pack.jj" },
 }
 ```
-
-## Conflict resolution merge tool
-
-The [`jj-diffconflicts` plugin](https://github.com/rafikdraoui/jj-diffconflicts) provides an interface to resolve merge conflicts. It can be configured to be invoked through `jj resolve`.
