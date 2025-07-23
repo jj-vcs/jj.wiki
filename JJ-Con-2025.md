@@ -39,7 +39,7 @@ Time | Schedule
 
 
 ### Presentations
-- **Call for Presenters** Jul 18 - Aug 1: A spreadsheet will be shared in discord calling for presenters. Presenters should state their topic, brief intro, time required and affiliation. Remote presenters are allowed.
+- **Call for Presenters** Jul 18 - Aug 1: [Spreadsheet](https://docs.google.com/spreadsheets/u/1/d/1XxV_LXCQsIhjpFZramIEJUHPSP-rQyC86Nd9pILJdzI) is shared in discord calling for presenters. Presenters should state their topic, brief intro, time required and affiliation. Remote presenters are allowed.
 - **Vote for Presenters** Aug 1 - Aug 18: All discord community members can vote. Top 5 most up-voted topics get selected. If there are too many remote presenters, we (JJ team at Google) may prioritize topics with fewer votes to ensure a good balance. See [disclaimer](#disclaimer) section below.
 - **Announce Presenters** Sep 1: The topics that are selected are announced.
 
