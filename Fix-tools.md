@@ -16,8 +16,11 @@
 ```toml
 [fix.tools.biome]
 command = ["biome", "check", "--stdin-file-path=$path", "--write"]
-# run with npx:          command = ["npx", "@biomejs/biome", "check", "--stdin-file-path=$path", "--write"]
-# run from node_modules: command = ["node_modules/.bin/biome", "check", "--stdin-file-path=$path", "--write"]
+# run with npx:
+#   command = ["npx", "@biomejs/biome", "check", "--stdin-file-path=$path", "--write"]
+# run from node_modules:
+#   command = ["node_modules/.bin/biome", "check", "--stdin-file-path=$path", "--write"]
+
 patterns = [
     "glob:'**/*.js'",
     "glob:'**/*.jsx'",
@@ -44,8 +47,10 @@ patterns = ["root-glob:'**/*.cs'"]
 ```toml
 [fix.tools.prettier]
 command = ["prettier", "--stdin-filepath", "$path"]
-# run with npx:          command = ["npx", "prettier", "--stdin-filepath", "$path"]
-# run from node_modules: command = ["node_modules/.bin/prettier", "--stdin-filepath", "$path"]
+# run with npx:
+#   command = ["npx", "prettier", "--stdin-filepath", "$path"]
+# run from node_modules:
+#   command = ["node_modules/.bin/prettier", "--stdin-filepath", "$path"]
 patterns = [
     "glob:'**/*.js'",
     "glob:'**/*.jsx'",
@@ -66,6 +71,16 @@ patterns = [
 [fix.tools.rubocop]
 command = ["rubocop", "--config", ".rubocop.yml", "--autocorrect", "--stdin", "$path", "--stderr"]
 patterns = ["glob:'**/*.rb'"]
+```
+
+## Rustfmt
+
+[Rustfmt]() is a formatter for Rust files.
+
+```toml
+[fix.tools.rustfmt]
+command = ["rustfmt", "--emit", "stdout", "--edition", "2021"]
+patterns = ["glob:'**/*.rs'"]
 ```
 
 ## Terraform
