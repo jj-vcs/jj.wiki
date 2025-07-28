@@ -1,0 +1,79 @@
+`jj fix` allows you to run a "fix tool" like a formatter, linter, etc., against every commit in a branch all at once.
+
+# Protocol
+
+- The tool must accept the original source code on standard input
+- The tool must output the fixed source code on standard output
+- The tool may output human-readable information on standard error, this will be displayed to the user
+- The replacement variable `$path` may be used to pass the file name to the fix tool.
+
+# Tools
+
+## Biome
+
+[Biome](https://biomejs.dev) is a JavaScript formatter and linter.
+
+```toml
+[fix.tools.biome]
+command = ["biome", "check", "--stdin-file-path=$path", "--write"]
+# run with npx:          command = ["npx", "@biomejs/biome", "check", "--stdin-file-path=$path", "--write"]
+# run from node_modules: command = ["node_modules/.bin/biome", "check", "--stdin-file-path=$path", "--write"]
+patterns = [
+    "glob:'**/*.js'",
+    "glob:'**/*.jsx'",
+    "glob:'**/*.ts'",
+    "glob:'**/*.tsx'",
+    "glob:'**/*.json'",
+    ]
+```
+
+## CSharpier
+
+[CSharpier](https://csharpier.com/) is an opinionated formatter for C# files.
+
+```toml
+[fix.tools.csharpier]
+command = ["dotnet", "csharpier", "--write-stdout"]
+patterns = ["root-glob:'**/*.cs'"]
+```
+
+## Prettier
+
+[Prettier](https://prettier.io/) is a JavaScript formatter. It supports related languages as well, such as HTML, CSS, and Markdown.
+
+```toml
+[fix.tools.prettier]
+command = ["prettier", "--stdin-filepath", "$path"]
+# run with npx:          command = ["npx", "prettier", "--stdin-filepath", "$path"]
+# run from node_modules: command = ["node_modules/.bin/prettier", "--stdin-filepath", "$path"]
+patterns = [
+    "glob:'**/*.js'",
+    "glob:'**/*.jsx'",
+    "glob:'**/*.ts'",
+    "glob:'**/*.tsx'",
+    "glob:'**/*.json'",
+    "glob:'**/*.html'",
+    "glob:'**/*.md'",
+    "glob:'**/*.css'",
+    ]
+```
+
+## Rubocop
+
+[Rubocop](https://rubocop.org/) is a formatter and linter for Ruby files.
+
+```toml
+[fix.tools.rubocop]
+command = ["rubocop", "--config", ".rubocop.yml", "--autocorrect", "--stdin", "$path", "--stderr"]
+patterns = ["glob:'**/*.rb'"]
+```
+
+## Terraform
+
+[Terraform](https://developer.hashicorp.com/terraform) is an Infrastructure-as-Code tool.
+
+```toml
+[fix.tools.terraform]
+command = ["terraform", "fmt", "-"]
+patterns = ["glob:'**/*.tf'"]
+```
