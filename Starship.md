@@ -123,6 +123,12 @@ Example screenshot:
   + detect_folders = [".jj"]
   ```
 
+- **`shell`**. Starship defaults to using the parent shell for custom modules. Depending on the shell in use, using a more minimal shell and avoiding shell init sourcing can be much faster.
+
+  ```diff
+  + shell = ["sh", "--norc", "--noprofile"]
+  ```
+
 ## Using starship-jj in Starship
 
 starship-jj uses the jj-cli crate to have better performance than having multiple jj invocations in your starship.toml
