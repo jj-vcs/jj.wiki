@@ -2,6 +2,8 @@
 
 https://starship.rs/ is a cross-shell prompt.
 
+### Basic prompt
+
 For some info about the jj change you are currently at you can use:
 ```toml
 [custom.jj]
@@ -17,18 +19,18 @@ jj log --revisions @ --limit 1 --ignore-working-copy --no-graph --color always  
   )
 '
 '''
-when = "jj root"
+when = "jj --ignore-working-copy root"
 symbol = "jj"
 
 [custom.jjstate]
-when = "jj root"
+when = "jj --ignore-working-copy root"
 command = '''
-jj log -r@ -n1 --no-graph -T "" --stat | tail -n1 | sd "(\d+) files? changed, (\d+) insertions?\(\+\), (\d+) deletions?\(-\)" ' ${1}m ${2}+ ${3}-' | sd " 0." ""
+jj log -r@ -n1 --ignore-working-copy --no-graph -T "" --stat | tail -n1 | sd "(\d+) files? changed, (\d+) insertions?\(\+\), (\d+) deletions?\(-\)" ' ${1}m ${2}+ ${3}-' | sd " 0." ""
 '''
 ```
 
 > [!TIP]
-> You can add the `--ignore-working-copy` flag to the `jj root` call, which tells `jj` not to update its snapshot of the working copy, to improve performance of the `when` check.
+> 
 
 This is partially inspired by the [[Fish Shell|Fish Shell]] prompt example. This is a quick solution, feel free to improve on it and share your improvements.
 
@@ -36,16 +38,15 @@ Example screenshot:
 
 <img width="612" alt="image" src="https://github.com/user-attachments/assets/b12e8076-4745-4fe4-a860-65b9ddbc48b9" />
 
----
+### Alternative prompt
 
-Here's an alternate configuration. Importantly, by using `detect_folders` and removing the `when=true` we can remove a (very expensive!) shell invocation and only show the status on actual jj repositories.
+This prompt uses more emojis and also disables Git modules when JJ is found:
 
 ```toml
 # custom module for jj status
 [custom.jj]
-ignore_timeout = true
 description = "The current jj status"
-detect_folders = [".jj"]
+when = "jj --ignore-working-copy root"
 symbol = "🥋 "
 command = '''
 jj log --revisions @ --no-graph --ignore-working-copy --color always --limit 1 --template '
@@ -68,29 +69,59 @@ jj log --revisions @ --no-graph --ignore-working-copy --color always --limit 1 -
 '
 '''
 
-# optionally disable git modules
-[git_state]
+# optionally disable git modules when JJ is found.
+# Note that you'll need to add ${custom.git_branch}, ${custom.git_commit} etc
+# into format: https://starship.rs/config/#default-prompt-format
+[git_status]
 disabled = true
+
+[custom.git_status]
+when = "! jj --ignore-working-copy root"
+command = "starship module git_status"
+style = "" # This disables the default "(bold green)" style
+description = "Only show git_status if we're not in a jj repo"
 
 [git_commit]
 disabled = true
 
+[custom.git_commit]
+when = "! jj --ignore-working-copy root"
+command = "starship module git_commit"
+style = ""
+description = "Only show git_commit if we're not in a jj repo"
+
 [git_metrics]
 disabled = true
+
+[custom.git_metrics]
+when = "! jj --ignore-working-copy root"
+command = "starship module git_metrics"
+description = "Only show git_metrics if we're not in a jj repo"
+style = ""
 
 [git_branch]
 disabled = true
 
-# re-enable git_branch as long as we're not in a jj repo
 [custom.git_branch]
-when = true
-command = "jj root >/dev/null 2>&1 || starship module git_branch"
+when = "! jj --ignore-working-copy root"
+command = "starship module git_branch"
 description = "Only show git_branch if we're not in a jj repo"
+style = ""
 ```
 
 Example screenshot:
 
 <img width="709" alt="image" src="https://github.com/user-attachments/assets/2b8c84f8-c0f8-4871-bd48-eda8df65ea88" />
+
+### Performance tips
+
+- **`--ignore-working-copy`.** The commands above use a `jj --ignore-working-copy` flag. This tells `jj` not to update its snapshot of the working copy, and improves performance of the prompt.
+- **`detect_folders`**. The `when = "jj --ignore-working-copy root"` config requires a shell invocation, which has performance overhead. The overhead is small (~12 ms on a MacBook Pro with M2) but not zero. If you’d like to avoid it, use `detect_folders` instead (but note that the JJ prompt will only be shown in the root of the repo, then):
+
+  ```diff
+  - when = "jj --ignore-working-copy root"
+  + detect_folders = [".jj"]
+  ```
 
 ## Using starship-jj in Starship
 
@@ -106,6 +137,7 @@ install via
 and add it to your starship.toml
 
 ```toml
+# Extend the default format config: https://starship.rs/config/#default-prompt-format
 format="""
 ...
 ${custom.jj}\
