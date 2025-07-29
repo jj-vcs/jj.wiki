@@ -31,8 +31,7 @@ jj log -r@ -n1 --ignore-working-copy --no-graph -T "" --stat | tail -n1 | sd "(\
 
 > [!TIP]
 > 
-
-This is partially inspired by the [[Fish Shell|Fish Shell]] prompt example. This is a quick solution, feel free to improve on it and share your improvements.
+> This is partially inspired by the [[Fish Shell|Fish Shell]] prompt example. This is a quick solution, feel free to improve on it and share your improvements.
 
 Example screenshot:
 
