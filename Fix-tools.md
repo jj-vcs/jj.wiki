@@ -6,6 +6,7 @@
 - The tool must output the fixed source code on standard output
 - The tool may output human-readable information on standard error, this will be displayed to the user
 - The replacement variable `$path` may be used to pass the file name to the fix tool.
+- The tool is executed with the workspace root as its working directory.
 
 # Tools
 
