@@ -70,7 +70,7 @@ jj log --revisions @ --no-graph --ignore-working-copy --color always --limit 1 -
 '''
 
 # optionally disable git modules when JJ is found.
-# Note that you'll need to add ${custom.git_branch}, ${custom.git_commit} etc
+# note that you'll need to add ${custom.git_branch}, ${custom.git_commit} etc
 # into format: https://starship.rs/config/#default-prompt-format
 [git_status]
 disabled = true
