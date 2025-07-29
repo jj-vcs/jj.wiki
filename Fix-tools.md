@@ -93,3 +93,13 @@ patterns = ["glob:'**/*.rs'"]
 command = ["terraform", "fmt", "-"]
 patterns = ["glob:'**/*.tf'"]
 ```
+
+## ruff
+
+[Ruff](https://astral.sh/ruff) is a linter and formatter for Python files
+
+```toml
+[fix.tools.ruff]
+command = ["ruff", "-", "--stdin-filename=$path"]
+patterns = ["glob:'**/*.py'"]
+```
