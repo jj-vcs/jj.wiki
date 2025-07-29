@@ -76,7 +76,7 @@ patterns = ["glob:'**/*.rb'"]
 
 ## Rustfmt
 
-[Rustfmt]() is a formatter for Rust files.
+[Rustfmt](https://github.com/rust-lang/rustfmt) is a formatter for Rust files.
 
 ```toml
 [fix.tools.rustfmt]
