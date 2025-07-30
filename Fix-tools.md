@@ -89,6 +89,16 @@ command = ["rubocop", "--config", ".rubocop.yml", "--autocorrect", "--stdin", "$
 patterns = ["glob:'**/*.rb'"]
 ```
 
+## ruff
+
+[Ruff](https://astral.sh/ruff) is a linter and formatter for Python files
+
+```toml
+[fix.tools.ruff]
+command = ["ruff", "-", "--stdin-filename=$path"]
+patterns = ["glob:'**/*.py'"]
+```
+
 ## Rustfmt
 
 [Rustfmt](https://github.com/rust-lang/rustfmt) is a formatter for Rust files.
@@ -107,14 +117,4 @@ patterns = ["glob:'**/*.rs'"]
 [fix.tools.terraform]
 command = ["terraform", "fmt", "-"]
 patterns = ["glob:'**/*.tf'"]
-```
-
-## ruff
-
-[Ruff](https://astral.sh/ruff) is a linter and formatter for Python files
-
-```toml
-[fix.tools.ruff]
-command = ["ruff", "-", "--stdin-filename=$path"]
-patterns = ["glob:'**/*.py'"]
 ```
