@@ -41,6 +41,21 @@ command = ["dotnet", "csharpier", "--write-stdout"]
 patterns = ["root-glob:'**/*.cs'"]
 ```
 
+## Gofmt, gofumpt
+
+The trivial config works for many Go ecosystem tools.
+
+```toml
+[fix.tools.gofmt]
+patterns = ["glob:'**/*.go'"]
+command = ["gofmt"]
+
+# [fix.tools.gofumpt]
+# patterns = ["glob:'**/*.go'"]
+# command = ["gofumpt"]
+```
+
+
 ## Prettier
 
 [Prettier](https://prettier.io/) is a JavaScript formatter. It supports related languages as well, such as HTML, CSS, and Markdown.
