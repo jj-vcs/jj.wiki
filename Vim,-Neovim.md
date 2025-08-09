@@ -122,6 +122,8 @@ To use, run i.e. `jj split -i --tool neovim`, stage changes how you normally wou
 
 * [`vcmarkers.nvim`](https://github.com/algmyr/vcmarkers.nvim) adds highlighting and operation for various conflict marker styles, but with specialized support for jj's conflict markers (e.g. cycling which side is shown as a snapshot).
 
+* [`nvim-treesitter-jjconfig`](https://github.com/acarapetis/nvim-treesitter-jjconfig) provides syntax highlighting (and other treesitter features) for revset and template expressions in jj configuration files.
+
 ### Extensions
 
 * [`zschreur/telescope-jj.nvim`](https://github.com/zschreur/telescope-jj.nvim) is a Neovim plugin to provide you with similar behavior to Telescope's `builtin.git_files` and `builtin.git_status` functions, as well listing conflicts.
