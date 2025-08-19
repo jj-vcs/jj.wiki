@@ -5,6 +5,7 @@ TODO: De-duplicate this information with the Jujutsu docs page [Community-built 
 - https://github.com/gulbanana/gg — GUI made with Tauri
 - www.visualjj.com — Visual Studio Code plugin/GUI, proprietary
 - https://github.com/keanemind/jjk — Jujutsu (jj) VCS support for VS Code, MIT license
+- [Selvejj](https://selvejj.com) - Jujutsu support in JetBrains IDEs.
 
 ## TUI
 
