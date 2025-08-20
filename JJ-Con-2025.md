@@ -12,14 +12,14 @@ Location: 1195 Borregas Ave, Sunnyvale CA 94089
 Time | Schedule
 -- | --
 8 am | Breakfast, Small talk
-9 am | Keynote
+9 am | Keynote by Martin von Zweigbergk
 9:15 am | Presentation slot (30 minutes)
 9:45 am | Break
 10 am | Presentation slot (30 minutes)
 10:30 am | Presentation slot (30 minutes)
 11 am | Break
 11:15 am | Presentation slot (30 minutes)
-11:45 am | Presentation slot (30 minutes)
+11:45 am | Presentation (30 minutes) - jj at Google by Martin von Zweigbergk
 12:15 pm | Lunch
 1:30 pm | Design session A (30 minutes)
 1:30 pm | Design session B (30 minutes)
