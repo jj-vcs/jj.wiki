@@ -109,6 +109,16 @@ command = ["rustfmt", "--emit", "stdout", "--edition", "2021"]
 patterns = ["glob:'**/*.rs'"]
 ```
 
+## shfmt
+
+[shfmt](https://github.com/mvdan/sh) is a formatter for bash/zsh scripts.
+
+```toml
+[fix.tools.shfmt]
+command = ["shfmt", "--filename=$path"]
+patterns = ["glob:'**/*.sh'"]
+```
+
 ## Terraform
 
 [Terraform](https://developer.hashicorp.com/terraform) is an Infrastructure-as-Code tool.
@@ -117,4 +127,14 @@ patterns = ["glob:'**/*.rs'"]
 [fix.tools.terraform]
 command = ["terraform", "fmt", "-"]
 patterns = ["glob:'**/*.tf'"]
+```
+
+## yamlfmt
+
+[yamlfmt](https://github.com/google/yamlfmt) formats YAML files.
+
+```toml
+[fix.tools.yamlfmt]
+command = ["yamlfmt", "-in"]
+patterns = ["glob:'**/*.yml'", "glob:'**/*.yaml'"]
 ```
