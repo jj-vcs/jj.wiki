@@ -9,17 +9,17 @@ Time: Sep 28, 2025 (Sunday)
 Location: 1195 Borregas Ave, Sunnyvale CA 94089
 
 
-Time | Schedule
--- | --
+Time | Schedule | Presenter | Details
+-- | -- | -- | --
 8 am | Breakfast, Small talk
-9 am | Keynote by Martin von Zweigbergk
-9:15 am | Presentation slot (30 minutes)
+9 am | Opening Keynote | Martin von Zweigbergk
+9:15 am | Mahou (魔法), A scripting language for Jujutsu | Philip Metzger | A brief introduction to a user-level scripting language (prototype) for the project and its design considerations (aka jj script). 
 9:45 am | Break
-10 am | Presentation slot (30 minutes)
-10:30 am | Presentation slot (30 minutes)
+10 am | Copy tracking in JJ & other VCSes | Josh Steadmon | A survey of how other VCSes have handled tracing ancestry of files across copies and renames, and our plans for doing the same in JJ 
+10:30 am | Version-controlling metadata | Rodrigo Damazio Bovendorp | We're seeing more and more use cases that require version-controlling not just file contents, but also a lot of metadata associated with them.
 11 am | Break
-11:15 am | Presentation slot (30 minutes)
-11:45 am | Presentation (30 minutes) - jj at Google by Martin von Zweigbergk
+11:15 am | Stupid jj tricks | André Arko | A survey of interesting revset aliases, templates, aliases, and other configuration to accomplish common (or not so common) tasks
+11:45 am | jj at Google | Martin von Zweigbergk | Architecture and future plans
 12:15 pm | Lunch
 1:30 pm | Design session A (30 minutes)
 1:30 pm | Design session B (30 minutes)
@@ -39,13 +39,13 @@ Time | Schedule
 
 
 ### Presentations
-- **Call for Presenters** Jul 18 - Aug 1: [Spreadsheet](https://docs.google.com/spreadsheets/u/1/d/1XxV_LXCQsIhjpFZramIEJUHPSP-rQyC86Nd9pILJdzI) is shared in discord calling for presenters. Presenters should state their topic, brief intro, time required and affiliation. Remote presenters are allowed.
+- **Call for Presenters** Jul 18 - Aug 1: [Spreadsheet](https://docs.google.com/spreadsheets/u/1/d/1XxV_LXCQsIhjpFZramIEJUHPSP-rQyC86Nd9pILJdzI) is shared in discord calling for presenters. Presenters should state their topic, brief intro, and affiliation. Remote presenters are allowed.
 - **Vote for Presenters** Aug 1 - Aug 18: All discord community members can vote. Top 5 most up-voted topics get selected. If there are too many remote presenters, we (JJ team at Google) may prioritize topics with fewer votes to ensure a good balance. See [disclaimer](#disclaimer) section below.
 - **Announce Presenters** Sep 1: The topics that are selected are announced.
 
 ### Design sessions
-- **Call for topics** Sep 1 - Sep 8: A spreadsheet will be shared in discord calling for design discussion proposers. Proposers should state the topic, their goal of the session, who to include in the discussion for it to be helpful, time required, and affiliation. The spreadsheet also has two extra columns “leader” and “note-taker”. The leader is responsible for keeping the discussion on track. The note-taker is responsible for taking notes that can later be shared online.
-- **Call for participants** Sep 8 - Sep 15: We will ask the community to add their names in each session they plan to join. Topics with most names gets selected. The reason for listing names instead of upvotes is because design sessions are intended to be more interactive. If there is not enough interest in design sessions, we may merge the split design sessions, or allocate more time for presentation/unconference.
+- **Call for topics** Sep 3 - Sep 8: A spreadsheet will be shared in discord calling for design discussion proposers. Proposers should state the topic and their goal of the session. The spreadsheet also has two extra columns “leader” and “note-taker”. The leader is responsible for keeping the discussion on track. The note-taker is responsible for taking notes that can later be shared online.
+- **Voting topics** Sep 8 - Sep 15: We will ask the community to vote for sessions they plan to join. Topics with most votes gets selected. If there is not enough interest in design sessions, we may merge the split design sessions, or allocate more time for presentation/unconference.
 - **Announce Schedule** Sep 18: The topics that are selected is announced.
 - At the meeting, attendees should choose a leader and a note-taker, if not determined in the spreadsheet already.
 If there are not enough topics for design sessions, extra time can be re-arranged to unconference.
