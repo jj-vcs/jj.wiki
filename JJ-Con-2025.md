@@ -44,8 +44,8 @@ Time | Schedule | Presenter | Details
 - **Announce Presenters** Sep 1: The topics that are selected are announced.
 
 ### Design sessions
-- **Call for topics** Sep 3 - Sep 8: A spreadsheet will be shared in discord calling for design discussion proposers. Proposers should state the topic and their goal of the session. The spreadsheet also has two extra columns “leader” and “note-taker”. The leader is responsible for keeping the discussion on track. The note-taker is responsible for taking notes that can later be shared online.
-- **Voting topics** Sep 8 - Sep 15: We will ask the community to vote for sessions they plan to join. Topics with most votes gets selected. If there is not enough interest in design sessions, we may merge the split design sessions, or allocate more time for presentation/unconference.
+- **Call for topics** Sep 3 - Sep 10: A spreadsheet will be shared in discord calling for design discussion proposers. Proposers should state the topic and their goal of the session. The spreadsheet also has two extra columns “leader” and “note-taker”. The leader is responsible for keeping the discussion on track. The note-taker is responsible for taking notes that can later be shared online.
+- **Voting topics** Sep 10 - Sep 15: We will ask the community to vote for sessions they plan to join. Topics with most votes gets selected. If there is not enough interest in design sessions, we may merge the split design sessions, or allocate more time for presentation/unconference.
 - **Announce Schedule** Sep 18: The topics that are selected is announced.
 - At the meeting, attendees should choose a leader and a note-taker, if not determined in the spreadsheet already.
 If there are not enough topics for design sessions, extra time can be re-arranged to unconference.
