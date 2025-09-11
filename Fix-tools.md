@@ -105,7 +105,7 @@ patterns = ["glob:'**/*.py'"]
 
 ```toml
 [fix.tools.rustfmt]
-command = ["rustfmt", "--emit", "stdout", "--edition", "2021"]
+command = ["rustfmt", "--emit", "stdout", "--edition", "2024"]
 patterns = ["glob:'**/*.rs'"]
 ```
 
