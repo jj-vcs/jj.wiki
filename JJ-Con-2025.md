@@ -21,13 +21,13 @@ Time | Schedule | Presenter | Details
 11:15 am | Stupid jj tricks | André Arko | A survey of interesting revset aliases, templates, aliases, and other configuration to accomplish common (or not so common) tasks
 11:45 am | jj at Google | Martin von Zweigbergk | Architecture and future plans
 12:15 pm | Lunch
-1:30 pm | Design session A (30 minutes)
-1:30 pm | Design session B (30 minutes)
-2 pm | Design session A (30 minutes)
-2 pm | Design session B (30 minutes)
+1:30 pm | Design session A (30 minutes) | | **Tagging**: Figure out how to handle tagging and not just specifically for the git backend. It's useful to be able to pinpoint a name to a specific commit (essentially bookmarks but for commits and inherently immutable). My main open question is handling changes in the revision the commit belongs to, be it through simple amendments/squashes or rebases of entire commit trees
+1:30 pm | Design session B (30 minutes) | | **Filtering and transforming commit graphs**: Discuss some ideas about a generalized 'filter' tool that can perform transormations on the commit graph to produce new commit graphs. The most common case for this is importing and exporting subprojects, but in theory many arbitrary transformations are usable. The biggest design questions I have is if filters should be "invertible" or not, how Change-IDs should work, etc. It would be good to know some use cases to scope things appropriately.
+2 pm | Design session A (30 minutes) | | **Handling very large directories and deep directories**: We have two kinds of problematic directories at Google. Some are very large (~100k entries). This makes them expensive to pass around and work with. Some directories are very deep (~15 levels?). This results in many round-trips to the server to find the leaves. It seems like we should be able to solve both problems by using something like prolly trees on a flat list of all the files in the repo. We have discussed this a bit internally and it seems promising, but it's going to be a lot of work, and not Git-compatible. This session would be about sharing the idea with others and hearing your feedback.
+2 pm | Design session B (30 minutes) | | **Code formatting brainstorm**: Do we have any opportunities to fundamentally improve the use of code formatters? Extreme examples include normalizing formatting upon snapshot and/or applying user formatting preferences when materializing file content for the working copy, diffs, merges etc.
 2:30 pm | Break
-3 pm | Design session A (45 minutes)
-3 pm | Design session B (45 minutes)
+3 pm | Design session A (45 minutes) | | **Topics**: This roundtable is about Topics and how to integrate them in a user-friendly way. Because there are some separate ideas floating around what they should be, so it'd be nice for the project to find some consensus on them. So we could progress on them for better Git interop. And since I'm here in person I bring the current v2 of the design doc as a starting point. Some major points of discussion probably will be my metadata oriented approach or something more physical since that is contested in the current PR. 
+3 pm | Design session B (45 minutes) | | **Command set**: If you look at jj {squash,split,commit,restore} combined with partial flags (--interactive, filesets) combined with -A/-B/--into etc., it's unclear whether the functionality is cleanly broken down into different commands anymore. This would be a session to rationalize the command set and available options.
 3:45 pm | Break
 4 pm | 30-minute unconference
 4:30 pm | 30 minute unconference
@@ -57,16 +57,15 @@ Upon arrival, we will ask all participants to create and vote on the topics. Bef
 - The speakers are up to the discretion of Google.
 
 ### After events
-- (Tentative) Sponsored dinner ERSC
+- (Tentative) Sponsored dinner by ERSC
 - Self-organized dinner
 
 ### RSVP
-- Opening date: TBD, likely before end of July
-- Closing date: Sep 12
+https://rsvp.withgoogle.com/events/jj-con-2025
 
 ## FAQ
-- Do I need a Google account to propose topics or vote?
-  No. You will need a Google account to access the spreadsheet for both presentations and design sessions. If you prefer not to use a Google account, you can also email kevincliao@google.com with your proposal or vote.
+- Do I need a Google account to propose topics?
+  No. You will need a Google account to access the spreadsheet for both presentations and design sessions proposals. If you prefer not to use a Google account, you can also email kevincliao@google.com with your proposal.
 
 ## Disclaimer:
 This conference aims to connect with the JJ community. The JJ team at Google, as your host, is committed to transparency in how this event is organized. While community votes largely determine the topics and speakers selected, we may occasionally override these selections for the following reasons:
