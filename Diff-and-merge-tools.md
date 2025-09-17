@@ -1,3 +1,11 @@
+Jujutsu uses diff and merge tools for three purposes:
+
+- **Diff viewing**.
+- **Diff editing** edits a revision or selects a subset of changes from a revision. This is used for most `--interactive` modes.
+- **Merging** resolves a merge conflict.
+
+## Beyond Compare
+
 [Beyond Compare](https://www.scootersoftware.com/home) is neither free as in freedom nor free as in beer. Only the "Pro" edition seems usable for version control.
 
 They do have a generous free trial. It's "30 days", but this only counts the days you actively use the program.
