@@ -57,7 +57,6 @@ Upon arrival, we will ask all participants to create and vote on the topics. Bef
 - The speakers are up to the discretion of Google.
 
 ### After events
-- (Tentative) Sponsored dinner by ERSC
 - Self-organized dinner
 
 ### RSVP
