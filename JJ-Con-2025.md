@@ -1,6 +1,3 @@
-> [!WARNING]  
-> Please note that the JJ team at Google is still working out the specifics for this conference, and the information in this document is subject to change.
-
 ## Schedule
 
 
