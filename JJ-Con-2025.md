@@ -3,7 +3,7 @@
 
 Time: Sep 28, 2025 (Sunday)
 
-Location: 1195 Borregas Ave, Sunnyvale CA 94089
+Location: Google Building MP6 (1195 Borregas Ave, Sunnyvale CA 94089)
 
 
 Time | Schedule | Presenter | Details
