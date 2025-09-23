@@ -1,5 +1,7 @@
 ## Schedule
 
+RSVP here: 
+https://rsvp.withgoogle.com/events/jj-con-2025
 
 Time: Sep 28, 2025 (Sunday)
 
