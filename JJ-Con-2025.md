@@ -49,16 +49,14 @@ Time | Schedule | Presenter | Details
 If there are not enough topics for design sessions, extra time can be re-arranged to unconference.
 
 ### Unconference
-Upon arrival, we will ask all participants to create and vote on the topics. Before and after each short break, we will ask participants to vote on topics. The most upvoted 4 topics gets picked. The first 30 minutes will be topics 1 and 4. The second 30 minutes will be topics 2 and 3.
+
+Unconference will only be available to in-person attendees.
 
 ### Keynote & Closing remarks
 - The speakers are up to the discretion of Google.
 
 ### After events
 - Self-organized dinner
-
-### RSVP
-https://rsvp.withgoogle.com/events/jj-con-2025
 
 ## FAQ
 - Do I need a Google account to propose topics?
