@@ -17,7 +17,7 @@ Time | Schedule | Presenter | Slides/Notes | Details
 -- | -- | -- | -- | --
 8 am | Breakfast, Small talk
 9 am | Opening Keynote | Martin von Zweigbergk
-9:15 am | Mahou (魔法), A scripting language for Jujutsu | Philip Metzger | https://docs.google.com/presentation/d/1rjkF7JOMHEM3DxKt6-6lYwH5oG5AN96OYv_xqQNgaNk/edit?usp=sharing | A brief introduction to a user-level scripting language (prototype) for the project and its design considerations (aka jj script). 
+9:15 am | Mahou (魔法), A scripting language for Jujutsu | Philip Metzger | [slides](https://docs.google.com/presentation/d/1rjkF7JOMHEM3DxKt6-6lYwH5oG5AN96OYv_xqQNgaNk) | A brief introduction to a user-level scripting language (prototype) for the project and its design considerations (aka jj script). 
 9:45 am | Break
 10 am | Copy tracking in JJ & other VCSes | Josh Steadmon  | | A survey of how other VCSes have handled tracing ancestry of files across copies and renames, and our plans for doing the same in JJ 
 10:30 am | Version-controlling metadata | Rodrigo Damazio Bovendorp | | We're seeing more and more use cases that require version-controlling not just file contents, but also a lot of metadata associated with them.
