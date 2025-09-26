@@ -11,7 +11,7 @@ To Join Remotely:
 - Keynote/Presentations (9am - 12:15pm): https://meet.google.com/bbd-affd-xik
 - Design session Track A (1:30pm – 5:10pm): https://meet.google.com/wtm-szav-vto
 - Design session Track B (1:30pm – 5:10pm): https://meet.google.com/pvw-uxxe-ssd
-
+- Unconference is in-person only and will not be available through Google Meet
 
 Time | Schedule | Presenter | Slides/Notes | Details
 -- | -- | -- | -- | --
