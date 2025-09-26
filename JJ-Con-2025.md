@@ -30,7 +30,8 @@ Time | Schedule | Presenter | Details
 3:45 pm | Break
 4 pm | 30-minute unconference
 4:30 pm | 30 minute unconference
-5 pm | End of conference (can hang around and chat)
+5 pm | Closing Remarks | Emily Shaffer
+5:05 pm | End of conference (can hang around and chat)
 6 pm | All individuals are asked to leave the building
 
 ## Topic selection
