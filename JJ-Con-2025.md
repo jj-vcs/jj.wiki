@@ -33,44 +33,8 @@ Time | Schedule | Presenter | Slides/Notes | Details
 3 pm | Design session A (45 minutes) | | | **Topics**: This roundtable is about Topics and how to integrate them in a user-friendly way. Because there are some separate ideas floating around what they should be, so it'd be nice for the project to find some consensus on them. So we could progress on them for better Git interop. And since I'm here in person I bring the current v2 of the design doc as a starting point. Some major points of discussion probably will be my metadata oriented approach or something more physical since that is contested in the current PR. 
 3 pm | Design session B (45 minutes) | | | **Command set**: If you look at jj {squash,split,commit,restore} combined with partial flags (--interactive, filesets) combined with -A/-B/--into etc., it's unclear whether the functionality is cleanly broken down into different commands anymore. This would be a session to rationalize the command set and available options.
 3:45 pm | Break
-4 pm | 30-minute unconference
-4:30 pm | 30 minute unconference
+4 pm | 30-minute unconference (in-person only)
+4:30 pm | 30 minute unconference (in-person only)
 5 pm | Closing Remarks | Emily Shaffer
 5:05 pm | End of conference (can hang around and chat)
 6 pm | All individuals are asked to leave the building
-
-## Topic selection
-
-
-### Presentations
-- **Call for Presenters** Jul 18 - Aug 1: [Spreadsheet](https://docs.google.com/spreadsheets/u/1/d/1XxV_LXCQsIhjpFZramIEJUHPSP-rQyC86Nd9pILJdzI) is shared in discord calling for presenters. Presenters should state their topic, brief intro, and affiliation. Remote presenters are allowed.
-- **Vote for Presenters** Aug 1 - Aug 18: All discord community members can vote. Top 5 most up-voted topics get selected. If there are too many remote presenters, we (JJ team at Google) may prioritize topics with fewer votes to ensure a good balance. See [disclaimer](#disclaimer) section below.
-- **Announce Presenters** Sep 1: The topics that are selected are announced.
-
-### Design sessions
-- **Call for topics** Sep 3 - Sep 10: A spreadsheet will be shared in discord calling for design discussion proposers. Proposers should state the topic and their goal of the session. The spreadsheet also has two extra columns “leader” and “note-taker”. The leader is responsible for keeping the discussion on track. The note-taker is responsible for taking notes that can later be shared online.
-- **Voting topics** Sep 10 - Sep 15: We will ask the community to vote for sessions they plan to join. Topics with most votes gets selected. If there is not enough interest in design sessions, we may merge the split design sessions, or allocate more time for presentation/unconference.
-- **Announce Schedule** Sep 18: The topics that are selected is announced.
-- At the meeting, attendees should choose a leader and a note-taker, if not determined in the spreadsheet already.
-If there are not enough topics for design sessions, extra time can be re-arranged to unconference.
-
-### Unconference
-
-Unconference will only be available to in-person attendees.
-
-### Keynote & Closing remarks
-- The speakers are up to the discretion of Google.
-
-### After events
-- Self-organized dinner
-
-## FAQ
-- Do I need a Google account to propose topics?
-  No. You will need a Google account to access the spreadsheet for both presentations and design sessions proposals. If you prefer not to use a Google account, you can also email kevincliao@google.com with your proposal.
-
-## Disclaimer:
-This conference aims to connect with the JJ community. The JJ team at Google, as your host, is committed to transparency in how this event is organized. While community votes largely determine the topics and speakers selected, we may occasionally override these selections for the following reasons:
-- Significant overlap with another already chosen topic.
-- The topic is primarily an advertisement for a for-profit tool.
-- To balance the ratio of onsite and remote speakers.
-- There may be other reasons not listed above.
