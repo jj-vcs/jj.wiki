@@ -3,7 +3,7 @@
 RSVP here: 
 https://rsvp.withgoogle.com/events/jj-con-2025
 
-Time: Sep 28, 2025 (Sunday)
+Time: Sep 28, 2025 (Sunday). All times on this page in Pacific Daylight Time.
 
 Location: Google Building MP6 (1195 Borregas Ave, Sunnyvale CA 94089)
 
