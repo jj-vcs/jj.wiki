@@ -5,7 +5,7 @@ https://rsvp.withgoogle.com/events/jj-con-2025
 
 **Time**: Sep 28, 2025 (Sunday). All times on this page in Pacific Daylight Time.
 
-**Location**: Google Building MP6 (1195 Borregas Ave, Sunnyvale CA 94089)
+**Location**: Google Building MP6 ([1195 Borregas Ave, Sunnyvale CA 94089](https://maps.app.goo.gl/kaDoDy65CprwcmqL7))
 
 **Directions**: Use the north door of the building (but not the one that goes to a bike repair shop). There should be plenty of signage pointing you in the right direction. We recommend parking in the large parking lot to the north of the building; it's fine to park in any of the surrounding lots.
 
