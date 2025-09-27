@@ -7,7 +7,7 @@ https://rsvp.withgoogle.com/events/jj-con-2025
 
 **Location**: Google Building MP6 (1195 Borregas Ave, Sunnyvale CA 94089)
 
-**Directions**: Use the north door of the building (but not the one that goes to a bike repair shop). There should also be plenty of signage pointing you in the right direction. There is a large parking lot to the north; it's fine to park in any Google parking lot.
+**Directions**: Use the north door of the building (but not the one that goes to a bike repair shop). There should be plenty of signage pointing you in the right direction. There is a large parking lot to the north; it's fine to park in any Google parking lot.
 
 To Join Remotely:
 - Keynote/Presentations (9am - 12:15pm):
