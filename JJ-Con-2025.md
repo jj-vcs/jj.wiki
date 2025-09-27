@@ -7,6 +7,8 @@ Time: Sep 28, 2025 (Sunday). All times on this page in Pacific Daylight Time.
 
 Location: Google Building MP6 (1195 Borregas Ave, Sunnyvale CA 94089)
 
+Instructions: Use the north door of the building (but not the one that goes to a bike repair shop). There is also a large parking lot to the north. There should also be plenty of signage.
+
 To Join Remotely:
 - Keynote/Presentations (9am - 12:15pm):
    - Livestream through [GerritForgeTV](https://www.youtube.com/@GerritForgeTV)
