@@ -8,17 +8,17 @@ Time: Sep 28, 2025 (Sunday). All times on this page in Pacific Daylight Time.
 Location: Google Building MP6 (1195 Borregas Ave, Sunnyvale CA 94089)
 
 To Join Remotely:
-- Keynote/Presentations (9am - 12:15pm): https://meet.google.com/bbd-affd-xik
+- Keynote/Presentations (9am - 12:15pm):
+   - Livestream through [GerritForgeTV](https://www.youtube.com/@GerritForgeTV)
+   - https://meet.google.com/bbd-affd-xik
 - Design session Track A (1:30pm – 5:10pm): https://meet.google.com/wtm-szav-vto
 - Design session Track B (1:30pm – 5:10pm): https://meet.google.com/pvw-uxxe-ssd
 - Unconference is in-person only and will not be available through Google Meet
 
-Keynote/Presentations will also be livestreamed on [GerritForgeTV](https://www.youtube.com/@GerritForgeTV)
-
 
 Time | Schedule | Presenter | Slides/Notes | Details
 -- | -- | -- | -- | --
-8 am | Breakfast, Small talk
+8 am | Breakfast
 9 am | Opening Keynote | Martin von Zweigbergk
 9:15 am | Mahou (魔法), A scripting language for Jujutsu | Philip Metzger | [Slides](https://docs.google.com/presentation/d/1rjkF7JOMHEM3DxKt6-6lYwH5oG5AN96OYv_xqQNgaNk) | A brief introduction to a user-level scripting language (prototype) for the project and its design considerations (aka jj script). 
 9:45 am | Break
