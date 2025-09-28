@@ -24,7 +24,7 @@ Time | Schedule | Presenter | Slides/Notes | Details
 9 am | Opening Keynote | Martin von Zweigbergk
 9:15 am | Mahou (魔法), A scripting language for Jujutsu | Philip Metzger | [Slides](https://docs.google.com/presentation/d/1rjkF7JOMHEM3DxKt6-6lYwH5oG5AN96OYv_xqQNgaNk) | A brief introduction to a user-level scripting language (prototype) for the project and its design considerations (aka jj script). 
 9:45 am | Break
-10 am | Copy tracking in JJ & other VCSes | Josh Steadmon  | [Slides](https://docs.google.com/presentation/d/1H2idC8VZzeCMsBI4e1XgCAif2oyIZcLMpPJ4vtD0JrQ/edit?usp=sharing) | A survey of how other VCSes have handled tracing ancestry of files across copies and renames, and our plans for doing the same in JJ 
+10 am | Copy tracking in JJ & other VCSes | Josh Steadmon  | [Slides](https://docs.google.com/presentation/d/1H2idC8VZzeCMsBI4e1XgCAif2oyIZcLMpPJ4vtD0JrQ/edit?usp=sharing) [Initial Transcript](https://docs.google.com/document/d/1yw2wJjYHiKSbJTTqktroHyiW0k4xWEG5w-NbVW0otuY/edit?tab=t.0)| A survey of how other VCSes have handled tracing ancestry of files across copies and renames, and our plans for doing the same in JJ 
 10:30 am | Version-controlling metadata | Rodrigo Damazio Bovendorp | | We're seeing more and more use cases that require version-controlling not just file contents, but also a lot of metadata associated with them.
 11 am | Break
 11:15 am | Stupid jj tricks | André Arko | | A survey of interesting revset aliases, templates, aliases, and other configuration to accomplish common (or not so common) tasks
