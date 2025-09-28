@@ -27,7 +27,7 @@ Time | Schedule | Presenter | Slides/Notes | Details
 10 am | Copy tracking in JJ & other VCSes | Josh Steadmon  | [Slides](https://docs.google.com/presentation/d/1H2idC8VZzeCMsBI4e1XgCAif2oyIZcLMpPJ4vtD0JrQ/edit?usp=sharing) | A survey of how other VCSes have handled tracing ancestry of files across copies and renames, and our plans for doing the same in JJ 
 10:30 am | Version-controlling metadata | Rodrigo Damazio Bovendorp | | We're seeing more and more use cases that require version-controlling not just file contents, but also a lot of metadata associated with them.
 11 am | Break
-11:15 am | Stupid jj tricks | André Arko | | A survey of interesting revset aliases, templates, aliases, and other configuration to accomplish common (or not so common) tasks
+11:15 am | Stupid jj tricks | André Arko | [Slides](https://speakerdeck.com/indirect/stupid-jj-tricks) [Text](https://andre.arko.net/2025/09/28/stupid-jj-tricks/) | A survey of interesting revset aliases, templates, aliases, and other configuration to accomplish common (or not so common) tasks
 11:45 am | jj at Google | Martin von Zweigbergk | | Architecture and future plans
 12:15 pm | Lunch
 1:30 pm | Design session A (30 minutes) | | | **Tagging**: Figure out how to handle tagging and not just specifically for the git backend. It's useful to be able to pinpoint a name to a specific commit (essentially bookmarks but for commits and inherently immutable). My main open question is handling changes in the revision the commit belongs to, be it through simple amendments/squashes or rebases of entire commit trees
