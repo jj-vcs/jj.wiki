@@ -11,7 +11,7 @@ https://rsvp.withgoogle.com/events/jj-con-2025
 
 To Join Remotely:
 - Keynote/Presentations (9am - 12:15pm):
-   - Livestream through [GerritForgeTV](https://www.youtube.com/@GerritForgeTV)
+   - YouTube livestream through [GerritForgeTV](https://www.youtube.com/watch?v=WWNhqBCAETQ)
    - https://meet.google.com/bbd-affd-xik
 - Design session Track A (1:30pm – 5:10pm): https://meet.google.com/wtm-szav-vto
 - Design session Track B (1:30pm – 5:10pm): https://meet.google.com/pvw-uxxe-ssd
