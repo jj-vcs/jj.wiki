@@ -20,7 +20,7 @@ command = ["biome", "check", "--stdin-file-path=$path", "--write"]
 # run with npx:
 #   command = ["npx", "@biomejs/biome", "check", "--stdin-file-path=$path", "--write"]
 # run from node_modules:
-#   command = ["node_modules/.bin/biome", "check", "--stdin-file-path=$path", "--write"]
+#   command = ["$root/node_modules/.bin/biome", "check", "--stdin-file-path=$path", "--write"]
 
 patterns = [
     "glob:'**/*.js'",
@@ -66,7 +66,7 @@ command = ["prettier", "--stdin-filepath", "$path"]
 # run with npx:
 #   command = ["npx", "prettier", "--stdin-filepath", "$path"]
 # run from node_modules:
-#   command = ["node_modules/.bin/prettier", "--stdin-filepath", "$path"]
+#   command = ["$root/node_modules/.bin/prettier", "--stdin-filepath", "$path"]
 patterns = [
     "glob:'**/*.js'",
     "glob:'**/*.jsx'",
