@@ -21,14 +21,14 @@ To Join Remotely:
 Time | Schedule | Presenter | Slides/Notes | Details
 -- | -- | -- | -- | --
 8 am | Breakfast
-9 am | Opening Keynote | Martin von Zweigbergk
+9 am | Opening Keynote | Martin von Zweigbergk | [Slides](https://drive.google.com/file/d/1A2laOH3fCOksP3SP8qk7sMyZccuhMaJJ/view?usp=sharing)
 9:15 am | Mahou (魔法), A scripting language for Jujutsu | Philip Metzger | [Slides](https://docs.google.com/presentation/d/1rjkF7JOMHEM3DxKt6-6lYwH5oG5AN96OYv_xqQNgaNk) [Initial Transcript](https://docs.google.com/document/d/1yw2wJjYHiKSbJTTqktroHyiW0k4xWEG5w-NbVW0otuY/edit?usp=sharing) | A brief introduction to a user-level scripting language (prototype) for the project and its design considerations (aka jj script). 
 9:45 am | Break
 10 am | Copy tracking in JJ & other VCSes | Josh Steadmon  | [Slides](https://docs.google.com/presentation/d/1H2idC8VZzeCMsBI4e1XgCAif2oyIZcLMpPJ4vtD0JrQ/edit?usp=sharing) | A survey of how other VCSes have handled tracing ancestry of files across copies and renames, and our plans for doing the same in JJ 
 10:30 am | Version-controlling metadata | Rodrigo Damazio Bovendorp | | We're seeing more and more use cases that require version-controlling not just file contents, but also a lot of metadata associated with them.
 11 am | Break
 11:15 am | Stupid jj tricks | André Arko | [Slides](https://speakerdeck.com/indirect/stupid-jj-tricks) [Text](https://andre.arko.net/2025/09/28/stupid-jj-tricks/) | A survey of interesting revset aliases, templates, aliases, and other configuration to accomplish common (or not so common) tasks
-11:45 am | jj at Google | Martin von Zweigbergk | | Architecture and future plans
+11:45 am | Jujutsu at Google | Martin von Zweigbergk | [Slides](https://drive.google.com/file/d/1dVzug1lHoOxdbFu8gcCJCu-G_uVMUATI/view?usp=sharing) | Architecture and future plans
 12:15 pm | Lunch
 1:30 pm | Design session A (30 minutes) | | | **Tagging**: Figure out how to handle tagging and not just specifically for the git backend. It's useful to be able to pinpoint a name to a specific commit (essentially bookmarks but for commits and inherently immutable). My main open question is handling changes in the revision the commit belongs to, be it through simple amendments/squashes or rebases of entire commit trees
 1:30 pm | Design session B (30 minutes) | | | **Filtering and transforming commit graphs**: Discuss some ideas about a generalized 'filter' tool that can perform transormations on the commit graph to produce new commit graphs. The most common case for this is importing and exporting subprojects, but in theory many arbitrary transformations are usable. The biggest design questions I have is if filters should be "invertible" or not, how Change-IDs should work, etc. It would be good to know some use cases to scope things appropriately.
