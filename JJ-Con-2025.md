@@ -1,6 +1,6 @@
 ## Videos
 
-The videos of the talks are now available on Youtube: <https://www.youtube.com/playlist?list=PLOU2XLYxmsILM5cRwAK6yKdtKnCK6Y4Oh>.
+The videos of the talks and discussions are now available on Youtube: <https://www.youtube.com/playlist?list=PLOU2XLYxmsILM5cRwAK6yKdtKnCK6Y4Oh>.
 
 ## Schedule
 
