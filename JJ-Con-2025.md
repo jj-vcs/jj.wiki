@@ -1,21 +1,6 @@
+The videos of the talks are now available on Youtube: <https://www.youtube.com/playlist?list=PLOU2XLYxmsILM5cRwAK6yKdtKnCK6Y4Oh>.
+
 ## Schedule
-
-RSVP here: 
-https://rsvp.withgoogle.com/events/jj-con-2025
-
-**Time**: Sep 28, 2025 (Sunday). All times on this page in Pacific Daylight Time.
-
-**Location**: Google Building MP6 ([1195 Borregas Ave, Sunnyvale CA 94089](https://maps.app.goo.gl/kaDoDy65CprwcmqL7))
-
-**Directions**: Use the north door of the building. There should be plenty of signage pointing you in the right direction. We recommend parking in the large parking lot to the north of the building; it's fine to park in any of the surrounding lots.
-
-To Join Remotely:
-- Keynote/Presentations (9am - 12:15pm):
-   - https://meet.google.com/bbd-affd-xik
-- Design session Track A (1:30pm – 5:10pm): https://meet.google.com/wtm-szav-vto
-- Design session Track B (1:30pm – 5:10pm): https://meet.google.com/pvw-uxxe-ssd
-- Unconference is in-person only and will not be available through Google Meet
-
 
 Time | Schedule | Presenter | Slides/Notes | Details
 -- | -- | -- | -- | --
@@ -42,3 +27,22 @@ Time | Schedule | Presenter | Slides/Notes | Details
 5 pm | Closing Remarks | Emily Shaffer
 5:05 pm | End of conference (can hang around and chat)
 6 pm | All individuals are asked to leave the building
+
+
+## Out of date info (for historical purposes)
+
+RSVP here: 
+https://rsvp.withgoogle.com/events/jj-con-2025
+
+**Time**: Sep 28, 2025 (Sunday). All times on this page in Pacific Daylight Time.
+
+**Location**: Google Building MP6 ([1195 Borregas Ave, Sunnyvale CA 94089](https://maps.app.goo.gl/kaDoDy65CprwcmqL7))
+
+**Directions**: Use the north door of the building. There should be plenty of signage pointing you in the right direction. We recommend parking in the large parking lot to the north of the building; it's fine to park in any of the surrounding lots.
+
+To Join Remotely:
+- Keynote/Presentations (9am - 12:15pm):
+   - https://meet.google.com/bbd-affd-xik
+- Design session Track A (1:30pm – 5:10pm): https://meet.google.com/wtm-szav-vto
+- Design session Track B (1:30pm – 5:10pm): https://meet.google.com/pvw-uxxe-ssd
+- Unconference is in-person only and will not be available through Google Meet
