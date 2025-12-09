@@ -57,7 +57,7 @@ else
     # bash
     if [[ $PROMPT_COMMAND != *update_ps1_jjgit* ]]; then
         update_ps1_jjgit() {
-            PS1="$(jjgit_prompt)📦[\u@\h \W]$ "
+            PS1="\[$(jjgit_prompt)\]📦[\u@\h \W]$ "
         }
         PROMPT_COMMAND="update_ps1_jjgit${PROMPT_COMMAND:+; $PROMPT_COMMAND}"
     fi
