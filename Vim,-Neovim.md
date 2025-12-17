@@ -130,6 +130,8 @@ To use, run i.e. `jj split -i --tool neovim`, stage changes how you normally wou
 
 * [`Cretezy/neo-tree-jj.nvim`](https://github.com/Cretezy/neo-tree-jj.nvim) is a Neovim plugin to provide you with similar behavior to Neo-tree's `git_status` source. It can add a tab to Neo-tree to display the current status of a jj repo.
 
+* [`jj-log.nvim`](https://tangled.org/bpavuk.neocities.org/jj-log.nvim) is a simple way to bring the current revision message into Neovim statusbar and commands. Useful if you like keeping an eye on the description of what you are currently working on.
+
 
 ## AstroNvim/AstroCommunity
 
