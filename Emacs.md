@@ -39,3 +39,6 @@ A [jj backend](https://codeberg.org/emacs-jj-vc/vc-jj.el) for the built-in `vc` 
 The [jj-fzf](https://github.com/tim-janik/jj-fzf) TUI can be integrated into Emacs in terminal mode, to seamlessly carry out commit operations during Emacs use: 
 [Integrating jj-fzf into Emacs](https://testbit.eu/2025/jj-fzf-in-emacs).
 The blog article also covers an `after-save-hook` hook to keep the `jj operation log` updated with new snapshots once Emacs buffers are saved.
+
+## `majutsu` 
+[Majutsu](https://github.com/0WD0/majutsu) provides a magit-inspired interface for Jujutsu, offering an efficient way to interact with JJ repositories from within Emacs.
