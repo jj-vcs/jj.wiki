@@ -12,6 +12,7 @@ TODO: De-duplicate this information with the Jujutsu docs page [Community-built 
 
 - https://github.com/idursun/jjui — TUI made with Go. Well maintained.
 - https://github.com/Cretezy/lazyjj — TUI made with Ratatui
+- https://github.com/blazingjj/blazingjj — TUI made with Ratatui (fork of Lazyjj)
 - https://github.com/faldor20/jj_tui — TUI made with OCaml
 - https://github.com/tim-janik/jj-fzf — An [`fzf`](https://github.com/junegunn/fzf)-based interface
 - https://github.com/YPares/nujj/tree/master/jjiles — A `jj log` drop-in wrapper to make your log, op log and evolog reactive and interactive
