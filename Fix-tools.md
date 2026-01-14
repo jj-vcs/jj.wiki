@@ -28,7 +28,7 @@ patterns = [
     "glob:'**/*.ts'",
     "glob:'**/*.tsx'",
     "glob:'**/*.json'",
-    ]
+]
 ```
 
 ## CSharpier
@@ -99,7 +99,7 @@ patterns = [
     "glob:'**/*.html'",
     "glob:'**/*.md'",
     "glob:'**/*.css'",
-    ]
+]
 ```
 
 ## Rubocop
