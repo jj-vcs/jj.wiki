@@ -41,6 +41,16 @@ command = ["dotnet", "csharpier", "--write-stdout"]
 patterns = ["root-glob:'**/*.cs'"]
 ```
 
+## fish_indent
+
+[fish_indent](https://fishshell.com/docs/current/cmds/fish_indent.html) is the official indenter and prettifier shipped with fish shell.
+
+```toml
+[fix.tools.fish_indent]
+command = ["fish_indent"]
+patterns = ["glob:'**/*.fish'"]
+```
+
 ## Gofmt, gofumpt
 
 The trivial config works for many Go ecosystem tools.
@@ -55,6 +65,19 @@ command = ["gofmt"]
 # command = ["gofumpt"]
 ```
 
+## ktfmt
+
+[ktfmt](https://github.com/facebook/ktfmt) is a Kotlin formatter, based on google-java-format.
+
+```toml
+[fix.tools.ktfmt]
+command = ["ktfmt", "--kotlinlang-style", "--stdin-name=$path", "-"]
+patterns = ["glob:'**/*.kt'"]
+
+# --meta-style        Use 2-space block indenting 
+# --google-style      Google internal style (2 spaces)
+# --kotlinlang-style  Kotlin language guidelines style (4 spaces)
+```
 
 ## Prettier
 
