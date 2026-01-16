@@ -35,7 +35,7 @@ jjgit_prompt()
         # --ignore-working-copy: avoid inspecting $PWD and concurrent snapshotting which could create divergent commits
         printf '%s' "$(
         jj --ignore-working-copy --no-pager log --no-graph --color=always -r @ -T \
-        ' "jj:[@ " ++ concat( separate(" ", format_short_change_id_with_hidden_and_divergent_info(self),format_short_commit_id(commit_id),
+        ' "jj:[@ " ++ concat( separate(" ", format_short_change_id_with_change_offset(self),format_short_commit_id(commit_id),
         bookmarks,if(conflict,label("conflict","conflict"))))++"]" ' 2>/dev/null
         )"
     elif test "$jjgit" = git
