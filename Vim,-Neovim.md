@@ -116,6 +116,12 @@ To use, run i.e. `jj split -i --tool neovim`, stage changes how you normally wou
 
 ## Plugins supporting jj
 
+* [`jiejie.nvim`](https://github.com/jceb/jiejie.nvim) Neovim frontend for Jujutsu in the style of fugitive.
+
+* [`jj.nvim`](https://github.com/NicolasGB/jj.nvim) Drive Jujutsu (jj) VCS from Neovim like a pro.
+
+* [`jujutsu.nvim`](https://github.com/yannvanhalewyn/jujutsu.nvim) A Neovim frontend for Jujutsu with blazing fast UX.
+
 * [`jj-diffconflicts`](https://github.com/rafikdraoui/jj-diffconflicts) provides an interface to resolve merge conflicts. It can be configured to be invoked through `jj resolve`.
 
 * [`vcsigns.nvim`](https://github.com/algmyr/vcsigns.nvim) adds gutter signs and hunk operations for various version control systems, including dedicated support for jj.
