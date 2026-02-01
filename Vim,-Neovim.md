@@ -116,7 +116,7 @@ To use, run i.e. `jj split -i --tool neovim`, stage changes how you normally wou
 
 ## Plugins supporting jj
 
-* [`jiejie.nvim`](https://github.com/jceb/jiejie.nvim) Neovim frontend for Jujutsu in the style of fugitive.
+* [`jiejie.nvim`](https://github.com/jceb/jiejie.nvim) Neovim frontend for Jujutsu in the style of [`vim-fugitive`](https://github.com/jceb/jiejie.nvim).
 
 * [`jj.nvim`](https://github.com/NicolasGB/jj.nvim) Drive Jujutsu (jj) VCS from Neovim like a pro.
 
