@@ -20,7 +20,7 @@ jjgit_prompt()
     # echo "jj" or "git" if either is found in $PWD or its parent directories
     pwd_in_jjgit() {
         # using the shell is much faster than `git rev-parse --git-dir` or `jj root`
-        local D="/$PWD"
+        local D="$PWD"
         while test -n "$D"
         do
             test -e "$D/.jj" && { echo jj ; return ; }
