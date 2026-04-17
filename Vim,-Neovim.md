@@ -82,7 +82,7 @@ ui.editor = ["nvim", "--cmd", "let g:flatten_wait=1"]
 ```
 
 ## Using Neovim as a diff editor (with existing git tooling)
-The following merge-tool setup can be using to create a temporary parent and current git commit before invoking neovim, allowing you to use existing tooling like [`sindrets/diffviewiew.nvim`](https://github.com/sindrets/diffview.nvim), [`NeogitOrg/neogit`](https://github.com/NeogitOrg/neogit), or [`tpope/vim-fugitive`](https://github.com/tpope/vim-fugitive) to edit and stage hunks during `jj split -i`, `jj diffedit`, etc.
+The following merge-tool setup can be used to create temporary parent and current Git commits before invoking Neovim, allowing you to use existing tooling like [`sindrets/diffview.nvim`](https://github.com/sindrets/diffview.nvim), [`NeogitOrg/neogit`](https://github.com/NeogitOrg/neogit), or [`tpope/vim-fugitive`](https://github.com/tpope/vim-fugitive) to edit and stage hunks during `jj split -i`, `jj diffedit`, etc.
 
 <details>
   <summary>config.toml:</summary>
@@ -112,7 +112,7 @@ edit-args = [
 
 </details>
 
-To use, run i.e. `jj split -i --tool neovim`, stage changes how you normally would in git, then quit neovim.
+To use, run e.g. `jj split -i --tool neovim`, stage changes how you normally would in git, then quit Neovim.
 
 ## Plugins supporting jj
 
