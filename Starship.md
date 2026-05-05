@@ -122,6 +122,15 @@ Example screenshot:
   + detect_folders = [".jj"]
   ```
 
+- Faster location of .jj directory: Instead of using `jj --ignore-working-copy root` to test for being in a jj workspace, the following is about 5-10x faster on my system: `when = "while ! test -d .jj; do test $PWD = / && exit 1; cd -P ..; done; exit 0"` Swap the `exit 1` and `exit 0` to invert the test for the `custom.git*` entries
+
+- Don't search for the `.jj` directory if not in a git repository
+  - `require_repo = true` will do this and is very fast (<1ms with a warm cache on my machine)
+  - everybody should set this for the `custom.git*` entries to speed things 
+  - If you only use git colocated workspaces (default since 0.34) you can set this for the `custom.jj` entry as well.
+    - Downside is you won't get jj prompts for non-colocated workspaces
+    - Also there are 4 `custom.git*` entries, but only one `custom.jj` entry, so you get 80% of the performance benefit without this.
+
 - **`shell`**. Starship defaults to using the parent shell for custom modules. Depending on the shell in use, using a more minimal shell and avoiding shell init sourcing can be much faster.
 
   ```diff
