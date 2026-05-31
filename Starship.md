@@ -75,7 +75,8 @@ jj log --revisions @ --no-graph --ignore-working-copy --color always --limit 1 -
 disabled = true
 
 [custom.git_status]
-when = "! jj --ignore-working-copy root"
+when = "! jj --ignore-working-copy root" # Slow without `require_repo = true`
+require_repo = true # Avoids `when` eval overhead in plain dirs
 command = "starship module git_status"
 style = "" # This disables the default "(bold green)" style
 description = "Only show git_status if we're not in a jj repo"
@@ -85,15 +86,18 @@ disabled = true
 
 [custom.git_commit]
 when = "! jj --ignore-working-copy root"
+require_repo = true
 command = "starship module git_commit"
 style = ""
 description = "Only show git_commit if we're not in a jj repo"
+
 
 [git_metrics]
 disabled = true
 
 [custom.git_metrics]
 when = "! jj --ignore-working-copy root"
+require_repo = true
 command = "starship module git_metrics"
 description = "Only show git_metrics if we're not in a jj repo"
 style = ""
@@ -103,6 +107,7 @@ disabled = true
 
 [custom.git_branch]
 when = "! jj --ignore-working-copy root"
+require_repo = true
 command = "starship module git_branch"
 description = "Only show git_branch if we're not in a jj repo"
 style = ""
