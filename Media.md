@@ -4,6 +4,10 @@ This page contains links to external media resources about Jujutsu.
 
 - **Ongoing**: [Steve's Jujutsu Tutorial](https://steveklabnik.github.io/jujutsu-tutorial/) by Steve Klabnik
 
+## Books
+
+- **Jul 2026**: [Juju-chu! — Starting Your Jujutsu × AI Workflow with \`jj new\`](https://leanpub.com/juju-chu) by Yuka Ooka (also on Amazon: [Kindle](https://www.amazon.com/dp/B0H82MZBJH), [paperback](https://www.amazon.com/dp/B0H82KN1BH))
+
 ## Articles
 
 - **Jan 2025**: [Jujutsu VCS Introduction and Patterns](https://kubamartin.com/posts/introduction-to-the-jujutsu-vcs/) by Kuba Martin
