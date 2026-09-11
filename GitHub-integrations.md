@@ -28,17 +28,15 @@ $ jj spr land
 # jj-stack
 
 [jj-stack](https://github.com/bos/jj-stack) creates, updates, and merges stacks of GitHub pull
-requests from a linear series of Jujutsu changes. Each change gets its own PR, with each PR based
-on the one below it so reviewers see only that change's diff. It manages PR branches automatically
-and tracks PRs by change ID, preserving their discussions when you rewrite or reorder changes.
+requests (yes, using GitHub's new stack feature) from a series of Jujutsu changes. It manages PR branches automatically
+and tracks PRs by change ID, allowing you to fluidly rewrite or reorder your stacks.
 
 ```command
 # Create or update one PR per change in the current stack
 $ jj-stack submit
 
-# After editing a lower change, update the stack by naming its top change
-$ jj-stack submit <head-change-id>
+# After your changes are approved, merge them
+$ jj-stack merge <head-change-id>
 ```
 
-See the [user guide](https://www.serpentine.com/software/jj-stack/) for installation, merging,
-and keeping your local stack up to date after merges.
+See the [user guide](https://www.serpentine.com/software/jj-stack/) for details.
