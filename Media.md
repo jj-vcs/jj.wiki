@@ -6,7 +6,7 @@ This page contains links to external media resources about Jujutsu.
 
 ## Books
 
-- **Jul 2026**: [Juju-chu! — Starting Your Jujutsu × AI Workflow with \`jj new\`](https://leanpub.com/juju-chu) by Yuka Ooka (also on Amazon: [Kindle](https://www.amazon.com/dp/B0H82MZBJH), [paperback](https://www.amazon.com/dp/B0H82KN1BH))
+- **Jul 2026**: [Juju-chu! — Starting Your Jujutsu × AI Workflow with \`jj new\`](https://juju-chu.com/) by Yuka Ooka (also available in [Japanese](https://juju-chu.com/ja), [Spanish](https://juju-chu.com/es), and [Portuguese](https://juju-chu.com/pt))
 
 ## Articles
 
