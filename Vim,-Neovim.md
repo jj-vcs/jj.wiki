@@ -81,7 +81,21 @@ This pairs well with [`vim-jjdescription` Vim plugin](https://github.com/avm9996
 ui.editor = ["nvim", "--cmd", "let g:flatten_wait=1"]
 ```
 
-## Using Neovim as a diff editor (with existing git tooling)
+## Using Neovim as a diff editor
+
+As of [Neovim 0.12.0](https://github.com/neovim/neovim/pull/35448), neovim's builtin difftool (`nvim.difftool`) has built-in dirdiff support.  Setup is straightforward:
+
+```toml
+[merge-tools.nvim-difftool]
+program = "nvim"
+edit-args = ["-c", "packadd nvim.difftool", "-c", "DiffTool $left $right"]
+```
+
+(`nvim.difftool` is a "built-in" plugin shipped as part of core neovim, so there's nothing extra to install here)
+
+<details>
+<summary>pre-0.12.0, a complicated git-based alias is available</summary>
+
 The following merge-tool setup can be used to create temporary parent and current Git commits before invoking Neovim, allowing you to use existing tooling like [`sindrets/diffview.nvim`](https://github.com/sindrets/diffview.nvim), [`NeogitOrg/neogit`](https://github.com/NeogitOrg/neogit), or [`tpope/vim-fugitive`](https://github.com/tpope/vim-fugitive) to edit and stage hunks during `jj split -i`, `jj diffedit`, etc.
 
 <details>
@@ -113,6 +127,8 @@ edit-args = [
 </details>
 
 To use, run e.g. `jj split -i --tool neovim`, stage changes how you normally would in git, then quit Neovim.
+
+</details>
 
 ## Plugins supporting jj
 
