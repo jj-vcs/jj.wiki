@@ -5,7 +5,7 @@ For setting up completions, see <https://jj-vcs.github.io/jj/latest/install-and-
 
 ## Prompt
 
-**Update/Note:** As of fish 4.1.0 (unreleased as of writing), a basic jj prompt is shipped with fish out of the box: https://github.com/fish-shell/fish-shell/blob/master/share/functions/fish_jj_prompt.fish. You may still be interested in replacing the default `fish_jj_prompt` function with something more elaborate.
+**Update/Note:** As of fish 4.1.0, a basic jj prompt is shipped with fish out of the box: https://github.com/fish-shell/fish-shell/blob/master/share/functions/fish_jj_prompt.fish. You may still be interested in replacing the default `fish_jj_prompt` function with something more elaborate.
 
 -------
 
