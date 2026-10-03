@@ -43,7 +43,7 @@ See the [user guide](https://www.serpentine.com/software/jj-stack/) for details.
 
 # jip
 
-[jip](https://github.com/omarkohl/jip) creates and updates GitHub pull requests from Jujutsu changes. Each change gets its own PR, either alone or as a stack. jip creates and pushes the bookmarks for you. When you update a PR, jip posts a comment with the interdiff and filters out rebase noise, so reviewers see only what changed. It is the only stacked-PR tool on this page that works from a fork when you have no write access to the upstream repository. You merge PRs through the normal GitHub UI. GitHub's native stacks are supported (`--stack=gh-native`) but not required.
+[jip](https://github.com/omarkohl/jip) creates and updates GitHub pull requests from Jujutsu changes. Each change gets its own PR, either alone or as a stack. jip creates and pushes the bookmarks for you. When you update a PR, jip posts a comment with the interdiff and filters out rebase noise, so reviewers see only what changed. It is the only stacked-PR tool on this page that **works from a fork when you have no write access to the upstream repository**. You merge PRs through the normal GitHub UI. GitHub's native stacks are supported (`--stack=gh-native`) but not required.
 
 ```command
 # Create or update one PR per change in the stack (defaults to @-)
