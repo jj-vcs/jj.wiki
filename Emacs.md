@@ -8,7 +8,7 @@ Emacs modes like [`eglot`](https://github.com/joaotavora/eglot), the first-party
   (add-to-list 'project-vc-extra-root-markers ".jj"))
 ```
 
-[Projectile](https://github.com/bbatsov/projectile/), an alternative package for project management, has built-in recognition of `.jj` as being workspace roots already.
+`vc-jj` (version >=0.6) adds JJ support to project.el.  [Projectile](https://github.com/bbatsov/projectile/), an alternative package for project management, has built-in recognition of `.jj` as being workspace roots already.
 
 ## `ediff` as a merge tool
 
@@ -32,7 +32,7 @@ merge-args = ['-c',
 
 ## `vc-jj`
 
-A [jj backend](https://codeberg.org/emacs-jj-vc/vc-jj.el) for the built-in `vc` version control of Emacs.  It can be installed from GNU Elpa: https://elpa.gnu.org/packages/vc-jj.html
+A [jj backend](https://codeberg.org/emacs-jj-vc/vc-jj.el) for the built-in `vc` version control and `project.el` project support of Emacs.  It can be installed from GNU Elpa: https://elpa.gnu.org/packages/vc-jj.html
 
 ## `jj-fzf` Integration
 
