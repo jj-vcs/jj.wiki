@@ -8,6 +8,8 @@ TODO: De-duplicate this information with the Jujutsu docs page [Community-built 
 - [Selvejj](https://selvejj.com) - Jujutsu support in JetBrains IDEs.
 - [Jjewel](https://checksimsoftware.com/jjewel) - Native Mac GUI app, proprietary
 - [JayJay](https://github.com/hewigovens/jayjay) - Native macOS GUI built with Rust (jj-lib) + SwiftUI. Free and source-available.
+- [Randori](https://github.com/jeonsu0609/Randori) - Desktop GUI built with Rust (GG's jj engine) + GPUI, no webview. macOS, Windows and Linux. Apache-2.0.
+
 
 ## TUI
 
