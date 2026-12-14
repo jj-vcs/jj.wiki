@@ -9,6 +9,7 @@ TODO: De-duplicate this information with the Jujutsu docs page [Community-built 
 - [Jjewel](https://checksimsoftware.com/jjewel) - Native Mac GUI app, proprietary
 - [JayJay](https://github.com/hewigovens/jayjay) - Native macOS GUI built with Rust (jj-lib) + SwiftUI. Free and source-available.
 - [Randori](https://github.com/jeonsu0609/Randori) - Desktop GUI built with Rust (GG's jj engine) + GPUI, no webview. macOS, Windows and Linux. Apache-2.0.
+- [jj-versions](https://codeberg.org/aljazerzen/jj-versions) - Minimal Desktop GUI for Jujutsu VCS + GPUI. Apache-2.0.
 
 
 ## TUI
