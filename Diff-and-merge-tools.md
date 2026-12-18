@@ -79,3 +79,15 @@ conflict-marker-style = "git"
 Resolve conflicts with: ```jj resolve --tool weave```
 
 To set as default: ```jj config set --user ui.merge-editor "weave"```
+
+## triad
+
+[triad](https://github.com/lookbusy1344/triad-merge) is a fast GPUI merge and diff tool for Jujutsu, with syntax highlighting for 20 programming languages and translations for 14 spoken languages. It is written in 100% safe Rust and GPUI, and runs on macOS, Linux and Windows. Features include:
+
+- 3-way merge and diff
+- resolve a conflict in a commit below @
+- split @ into commits
+- absorb edits into a stack
+- read the history of a file from the operation log
+
+ It has full git support for core features, and opens a merge of one million lines x10 faster than VS Code.
