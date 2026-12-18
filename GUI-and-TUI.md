@@ -21,3 +21,4 @@ TODO: De-duplicate this information with the Jujutsu docs page [Community-built 
 - https://github.com/tim-janik/jj-fzf — An [`fzf`](https://github.com/junegunn/fzf)-based interface
 - https://github.com/YPares/nujj/tree/master/jjiles — A `jj log` drop-in wrapper to make your log, op log and evolog reactive and interactive
 - https://github.com/daeh/jujutsu-gi — TUI and CLI for managing jj workspaces. Made with Ratatui.
+- https://github.com/palaniraja/lj — TUI copying lazygit UI built with Go
