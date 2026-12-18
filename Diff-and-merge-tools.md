@@ -90,4 +90,38 @@ To set as default: ```jj config set --user ui.merge-editor "weave"```
 - absorb edits into a stack
 - read the history of a file from the operation log
 
- It has full git support for core features, and opens a merge of one million lines x10 faster than VS Code.
+It has full git support for core features, and opens a merge of one million lines x10 faster than VS Code.
+
+To configure your jj installation just use:
+
+```sh
+triad-merge install --jj --diff-editor
+```
+
+It writes all the necessary settings to your jj user config for merging and diffing.
+
+Direct commands include:
+
+```sh
+# Split
+triad-merge split                    # open Split into commits on @
+triad-merge split src/               # only the changes under src/
+triad-merge split -r @-              # split the parent of @
+
+# Absorb
+triad-merge absorb                   # window: each hunk goes to the commit that last changed its lines
+triad-merge absorb src/ --into @-    # only these paths, only into @-
+triad-merge absorb --from @-         # absorb the hunks of @- in place of @
+
+# Diff
+triad-merge diff                     # changed files in @ against @-, in a list
+triad-merge diff src/lib.rs          # one file against @-; edits save to the working copy
+triad-merge diff --rev 'trunk()'     # changed files against trunk()
+
+# Merge (resolve conflicts)
+triad-merge resolve                  # each conflicted file in @, in turn
+triad-merge resolve src/lib.rs       # one file
+triad-merge resolve src/lib.rs -r xyz          # a conflict in commit xyz; @ does not move
+```
+
+See the [users guide](https://github.com/lookbusy1344/triad-merge/blob/main/docs/USER-GUIDE.md).
